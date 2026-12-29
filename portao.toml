@@ -1,0 +1,7 @@
+# Portão de Qualidade: https://github.com/NebulozLTDA/portao-qualidade
+comando = "uv run --no-project python evals/portao/casos.py {saida}"
+avaliacao = ["evals/portao/"]
+limite_min = 5
+
+[metricas.acerto]
+margem = 0.01
