@@ -1,0 +1,21 @@
+{
+ "parte": "teste",
+ "perguntas": 135,
+ "sinais": {
+  "objeto": {
+   "acerto@1": 0.385,
+   "acerto@5": 0.541,
+   "acerto@10": 0.585
+  },
+  "trechos": {
+   "acerto@1": 0.563,
+   "acerto@5": 0.711,
+   "acerto@10": 0.778
+  },
+  "objeto+trechos": {
+   "acerto@1": 0.481,
+   "acerto@5": 0.726,
+   "acerto@10": 0.83
+  }
+ }
+}

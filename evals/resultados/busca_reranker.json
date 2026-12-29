@@ -1,0 +1,43 @@
+{
+ "parte": "teste",
+ "perguntas": 60,
+ "editais": 52,
+ "metodos": {
+  "bm25+capa:tipo": {
+   "acerto@1": 0.6166666666666667,
+   "acerto@3": 0.9,
+   "acerto@5": 0.9,
+   "acerto@10": 0.9333333333333333,
+   "mrr@10": 0.7496031746031747,
+   "ic95_acerto@5": [
+    0.8307692307692308,
+    0.9655172413793104
+   ],
+   "ms_mediana": 12.36970250010927,
+   "acerto@5/coloquial": 0.8285714285714286,
+   "acerto@5/formal": 1.0,
+   "acerto@5/item": 0.9285714285714286,
+   "acerto@5/prazo": 1.0,
+   "acerto@5/processo": 0.9285714285714286,
+   "acerto@5/valor": 0.7777777777777778
+  },
+  "hibrida+capa+rerank:tipo": {
+   "acerto@1": 0.6,
+   "acerto@3": 0.8,
+   "acerto@5": 0.85,
+   "acerto@10": 0.9333333333333333,
+   "mrr@10": 0.7143915343915345,
+   "ic95_acerto@5": [
+    0.7580645161290323,
+    0.9322033898305084
+   ],
+   "ms_mediana": 2307.866630999797,
+   "acerto@5/coloquial": 0.7714285714285715,
+   "acerto@5/formal": 0.96,
+   "acerto@5/item": 1.0,
+   "acerto@5/prazo": 0.8571428571428571,
+   "acerto@5/processo": 0.5,
+   "acerto@5/valor": 1.0
+  }
+ }
+}

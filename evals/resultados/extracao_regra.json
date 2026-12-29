@@ -1,0 +1,72 @@
+{
+ "modelo": "regra",
+ "parte": "teste",
+ "campos": {
+  "valor_total": {
+   "n": 115,
+   "certa": 66,
+   "errada": 12,
+   "omissa": 15,
+   "abstencao": 21,
+   "inventada": 1,
+   "precisao": 0.835,
+   "cobertura": 0.71,
+   "abstencao_correta": 0.955
+  },
+  "TODOS": {
+   "n": 602,
+   "certa": 470,
+   "errada": 71,
+   "omissa": 35,
+   "abstencao": 24,
+   "inventada": 2,
+   "precisao": 0.866,
+   "cobertura": 0.816,
+   "abstencao_correta": 0.923
+  },
+  "prazo_propostas": {
+   "n": 122,
+   "certa": 104,
+   "errada": 10,
+   "omissa": 4,
+   "abstencao": 3,
+   "inventada": 1,
+   "precisao": 0.904,
+   "cobertura": 0.881,
+   "abstencao_correta": 0.75
+  },
+  "modo_disputa": {
+   "n": 139,
+   "certa": 118,
+   "errada": 12,
+   "omissa": 9,
+   "abstencao": 0,
+   "inventada": 0,
+   "precisao": 0.908,
+   "cobertura": 0.849,
+   "abstencao_correta": null
+  },
+  "registro_de_precos": {
+   "n": 139,
+   "certa": 115,
+   "errada": 24,
+   "omissa": 0,
+   "abstencao": 0,
+   "inventada": 0,
+   "precisao": 0.827,
+   "cobertura": 0.827,
+   "abstencao_correta": null
+  },
+  "processo": {
+   "n": 87,
+   "certa": 67,
+   "errada": 13,
+   "omissa": 7,
+   "abstencao": 0,
+   "inventada": 0,
+   "precisao": 0.838,
+   "cobertura": 0.77,
+   "abstencao_correta": null
+  }
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "modelo": "local",
+ "parte": "teste",
+ "campos": {
+  "valor_total": {
+   "n": 21,
+   "certa": 10,
+   "errada": 0,
+   "omissa": 6,
+   "abstencao": 5,
+   "inventada": 0,
+   "precisao": 1.0,
+   "cobertura": 0.625,
+   "abstencao_correta": 1.0
+  },
+  "TODOS": {
+   "n": 49,
+   "certa": 27,
+   "errada": 2,
+   "omissa": 14,
+   "abstencao": 6,
+   "inventada": 0,
+   "precisao": 0.931,
+   "cobertura": 0.628,
+   "abstencao_correta": 1.0
+  },
+  "prazo_propostas": {
+   "n": 19,
+   "certa": 13,
+   "errada": 1,
+   "omissa": 4,
+   "abstencao": 1,
+   "inventada": 0,
+   "precisao": 0.929,
+   "cobertura": 0.722,
+   "abstencao_correta": 1.0
+  },
+  "processo": {
+   "n": 9,
+   "certa": 4,
+   "errada": 1,
+   "omissa": 4,
+   "abstencao": 0,
+   "inventada": 0,
+   "precisao": 0.8,
+   "cobertura": 0.444,
+   "abstencao_correta": null
+  }
+ }
+}

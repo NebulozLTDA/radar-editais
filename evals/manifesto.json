@@ -1,0 +1,2390 @@
+[
+ {
+  "id": "00003848000174-1-000031-2026",
+  "publicado": "2026-12-07",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "3a53dcffb9eb0b92fbfc070af71f0f72addeae457a08cfc2df3953bf81bfb808"
+   }
+  ]
+ },
+ {
+  "id": "00399857000126-1-000607-2026",
+  "publicado": "2026-12-01",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "7cba8e74ea9f672aeacde683226a04b6f4d049be90ee2e1cc55955c0540b1d79"
+   }
+  ]
+ },
+ {
+  "id": "01067479000146-1-000270-2026",
+  "publicado": "2026-12-01",
+  "documentos": [
+   {
+    "tipo": "Termo de Referência",
+    "sha256": "a2f7bff2a95de971012395d8675db08f596e1ba459b12a066988280ff0d45a18"
+   },
+   {
+    "tipo": "Edital",
+    "sha256": "696320eb9037b6bf9bfd0e057545a8eb67c60836f13f711fac65069a0eeb7322"
+   }
+  ]
+ },
+ {
+  "id": "01068348000183-1-000001-2027",
+  "publicado": "2026-12-02",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "2b76196efb21a3c49a38851e1c0208c04dd806f01b85317177dc6af3757dbdfc"
+   }
+  ]
+ },
+ {
+  "id": "01192607000183-1-000002-2026",
+  "publicado": "2026-12-01",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "711feb039b1032fa150c347eb3ec068e2ce5972aaafed28387c54aa5840b920e"
+   }
+  ]
+ },
+ {
+  "id": "01223632000187-1-000001-2027",
+  "publicado": "2026-12-03",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "e246085001301a6727c7e4037006dc9003b2f1fb1a172c28e65df93e7a95969e"
+   }
+  ]
+ },
+ {
+  "id": "01223753000129-1-000003-2026",
+  "publicado": "2026-12-01",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "2ccaa8887411a1177a7147137d5bd6abd3eef483d5856b69eff96deeeac61d73"
+   }
+  ]
+ },
+ {
+  "id": "01243423000103-1-000076-2026",
+  "publicado": "2026-12-01",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "03f836a6bc99d11945b34edb528dcca8c26687f82e073577eb5231a6edc6b90f"
+   }
+  ]
+ },
+ {
+  "id": "01263896000164-1-000959-2026",
+  "publicado": "2026-12-01",
+  "documentos": [
+   {
+    "tipo": "Termo de Referência",
+    "sha256": "0809439a013b84d0592f72389b54bdd09770cf68dc2947c637c493e3584ee8c4"
+   },
+   {
+    "tipo": "Edital",
+    "sha256": "6cf8f45ad94a6747159a33316a542683652955079a2e9a2e5a1efff201dfdc78"
+   }
+  ]
+ },
+ {
+  "id": "01291177000157-1-000001-2027",
+  "publicado": "2026-12-01",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "581d8f61db9ea85e6738774e798fab5da1ede6bd47cc187dee3af8814da7b23a"
+   },
+   {
+    "tipo": "Termo de Referência",
+    "sha256": "ac1ac210b4e06948eea3f7504f04f73baf57ffff52f5683d9bce1b714b561739"
+   }
+  ]
+ },
+ {
+  "id": "01409580000138-1-000026-2027",
+  "publicado": "2026-12-04",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "26dc911b73765d939cda4a2ebbf7bfaccd2ce761c278482276040ca886dd18a1"
+   },
+   {
+    "tipo": "Edital",
+    "sha256": "5ba2c7f34a5794c373c7c8f83df78b787ff1501d20ee85c17023981f53abca86"
+   },
+   {
+    "tipo": "Termo de Referência",
+    "sha256": "dc552e507be9a06c190b9b9fb9cdd1ba197db389ff7d2ba54c220d895a2f3735"
+   }
+  ]
+ },
+ {
+  "id": "01576782000174-1-000234-2026",
+  "publicado": "2026-12-02",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "c196b3fd486ee801ab95ead0cd09f4a2d1c7622b46de5afcecaaff0828421ecf"
+   },
+   {
+    "tipo": "Termo de Referência",
+    "sha256": "fdabf2ea9cc62b05cb48d879214c9dbb4cebc6fc95f4f0f68d0398db64af0130"
+   }
+  ]
+ },
+ {
+  "id": "01611489000109-1-000043-2026",
+  "publicado": "2026-12-07",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "94bfc130b95de5067b3ad492b58121993c55ad31e5870ac7b1d8b090d833e076"
+   }
+  ]
+ },
+ {
+  "id": "01612370000142-1-000099-2026",
+  "publicado": "2026-12-02",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "b6d95f943e62a88b6108026e52e2d596308ddb458cb807a6b08890c408c56cad"
+   }
+  ]
+ },
+ {
+  "id": "01614283000124-1-000039-2026",
+  "publicado": "2026-12-07",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "24c0c71a8c7b2ef6fd8fd819507bfb5b7037eaf9605d0726b04e0907c386e1d4"
+   }
+  ]
+ },
+ {
+  "id": "01616680000135-1-000001-2027",
+  "publicado": "2026-12-01",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "a2dde945944e143bbc328f53cef2cdaa0706bd93b6183c434febf0978549a21a"
+   }
+  ]
+ },
+ {
+  "id": "01616854000160-1-000044-2026",
+  "publicado": "2026-12-01",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "0dd6569442ac1f4f3bb5ae4b0682a474a6faff041635c0bddacbb2e78f3e4ada"
+   }
+  ]
+ },
+ {
+  "id": "01626099000102-1-000053-2026",
+  "publicado": "2026-12-01",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "597f9841ce99d56fadd04527e3fe9ebb302f158abf9c42685f9db0d2b9ba4991"
+   }
+  ]
+ },
+ {
+  "id": "01640429000106-1-000161-2026",
+  "publicado": "2026-12-02",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "a433f1472feabecc8dc4f776c7e83474c20c8516c862ee6732c1336f731fa253"
+   }
+  ]
+ },
+ {
+  "id": "01867376000160-1-000001-2027",
+  "publicado": "2026-12-02",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "ffd0de545228e08460ae403dadce6333ec120b1509277f5b9ebc4ed5502ffad7"
+   }
+  ]
+ },
+ {
+  "id": "02104328000183-1-000008-2026",
+  "publicado": "2026-12-01",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "24dd1b0f521fcc4cdd6919c56dc9740add02590de32bf34a56dda96a320c7435"
+   },
+   {
+    "tipo": "Edital",
+    "sha256": "61493debde94bf8834f8618ffa777fea6d2cc9905d6338e515cc04b166ffae0e"
+   },
+   {
+    "tipo": "Termo de Referência",
+    "sha256": "e0a8d289e82a0e89a77f9c4c12fa4809452db08f0ef76ab60ae12887b4844276"
+   }
+  ]
+ },
+ {
+  "id": "02204196000161-1-000546-2026",
+  "publicado": "2026-12-01",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "aab617930c5043c9e6054c0d54492ad0dc2919d285abe274d318c7349a7b8182"
+   },
+   {
+    "tipo": "Termo de Referência",
+    "sha256": "fdba0874790cdfc278864a9958422736bd77afc75b7928b1a5ac93c928b2a34c"
+   }
+  ]
+ },
+ {
+  "id": "02318396000145-1-000086-2026",
+  "publicado": "2026-12-04",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "e821618f3da0e5a4867e02196b9c749f68cd1b7e0f586e25d8b44e00c41d0276"
+   }
+  ]
+ },
+ {
+  "id": "02395812000109-1-000108-2026",
+  "publicado": "2026-12-02",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "dadadf1e5e0f8c337eb66066bd45d71030f82c6f2d46f8a53f5c0510cd0a4f6f"
+   },
+   {
+    "tipo": "Edital",
+    "sha256": "79fff1bc30a36959554287ea14503ed7806cb80fbfc2ce0209a7698649b71623"
+   },
+   {
+    "tipo": "Termo de Referência",
+    "sha256": "1ea6f1586e0dd775072a89ec7a34885a58cd23b846a8e84fffc184b04eddd803"
+   }
+  ]
+ },
+ {
+  "id": "02600963000151-1-000034-2026",
+  "publicado": "2026-12-08",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "343003ed2b90e70825e1df716ef6858bf96ebd8f186806908c430f6f7f85d0a9"
+   }
+  ]
+ },
+ {
+  "id": "02756070000108-1-000001-2027",
+  "publicado": "2026-12-04",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "2d37096667425189b7a1ffde2cf4cb22d782254e22bc9795b526e52fcacf3bb8"
+   },
+   {
+    "tipo": "Termo de Referência",
+    "sha256": "e7f6ec990d4947e690b5b4b155147c153b67cef546b511a8e00e487e7c9b3812"
+   }
+  ]
+ },
+ {
+  "id": "03165607000110-1-000178-2026",
+  "publicado": "2026-12-03",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "cce8f0b05b5a4724475891c51ac3a447088a43aac0299eeabbb798d1c200da3e"
+   }
+  ]
+ },
+ {
+  "id": "03381462000194-1-000010-2026",
+  "publicado": "2026-12-04",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "9bbda3a1230c77d05acd9c66c0e350b78eb09a122226cdd7ed9e22588b73d193"
+   }
+  ]
+ },
+ {
+  "id": "03567930000110-1-000031-2026",
+  "publicado": "2026-12-01",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "67ece5f0f729205159a80b17c88c4ab808bf94ea3aceb34a7b9e33dc287bffb2"
+   },
+   {
+    "tipo": "Edital",
+    "sha256": "4c394f2b736539872415167cea07ae0b88314fe465557b551c183a02f4b923ca"
+   },
+   {
+    "tipo": "Termo de Referência",
+    "sha256": "edf3a017e62df1635ae5e79dcbd54ff68428793c93f9d8660e99decb9c9596bf"
+   }
+  ]
+ },
+ {
+  "id": "04283040000149-1-000060-2026",
+  "publicado": "2026-12-07",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "3fa842fc3df72a3bb323e4f714ed24c556aa1e0222227543be671607b675d373"
+   }
+  ]
+ },
+ {
+  "id": "04424486000146-1-000016-2026",
+  "publicado": "2026-12-04",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "714c0500a04cfd35ea8c4b7a2224bda4f04e35d18a801a2ed679a159f2a82077"
+   }
+  ]
+ },
+ {
+  "id": "04812509000190-1-000372-2026",
+  "publicado": "2026-12-01",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "368de6a66d5751c47712808421685b492a70063d73616ccf6421b62676bb845b"
+   },
+   {
+    "tipo": "Termo de Referência",
+    "sha256": "e0e91deead1ad36cde93b679cf91da2d54683629b07048416031b9d29dae0300"
+   }
+  ]
+ },
+ {
+  "id": "04929345000185-1-000249-2026",
+  "publicado": "2026-12-01",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "e875d2ec973ac03957a58fd958ee43d8360c0e553dc32bd7208d531ab0f3e00e"
+   },
+   {
+    "tipo": "Termo de Referência",
+    "sha256": "7e73baf6488531de6e650c9a25453f231eb65d103b26d705210bf7925965b7f3"
+   }
+  ]
+ },
+ {
+  "id": "05138730000177-1-000140-2026",
+  "publicado": "2026-12-10",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "49a6e48be3dd3ecd90551e905ebbae9c52375f86dac746505d16ac181562fd66"
+   },
+   {
+    "tipo": "Edital",
+    "sha256": "0bec0681b8bbf4690c8c3fd6f004b9fff9bdad604cca64bd3d46524efecd77dc"
+   },
+   {
+    "tipo": "Edital",
+    "sha256": "d0fced3e2b7e0bc90927aabcca1baa8380bb6323b882e3872da78f22a1086d97"
+   },
+   {
+    "tipo": "Edital",
+    "sha256": "8f0de4d7c0bdafdfc6c27bc62e0ad1e4e89347e21c56be17e3ec0f33310074b2"
+   }
+  ]
+ },
+ {
+  "id": "05149109000109-1-000050-2026",
+  "publicado": "2026-12-01",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "705c59675fdb5d8e79a779f083805ba2b694b4e7278f85e1ff7f3175f6c87d37"
+   }
+  ]
+ },
+ {
+  "id": "05537196000171-1-000017-2026",
+  "publicado": "2026-12-04",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "c9c16b53773176a77e97bf3df0eca2a19e9e01fc36cdb45218c8b96cda33c067"
+   },
+   {
+    "tipo": "Termo de Referência",
+    "sha256": "01ab17e3791afa31eb45c83ca0f17184c1a2378acecba6486375d0050d2e742b"
+   }
+  ]
+ },
+ {
+  "id": "05873910000100-1-000011-2026",
+  "publicado": "2026-12-01",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "bcbba7c20f89157756dd9eb591cb50e81d39913cd3ca6f21c55551f8351ee98c"
+   },
+   {
+    "tipo": "Termo de Referência",
+    "sha256": "510af8813e60d36fee15bbade7484256ee27c8d95f599e35f0be5a619cd52440"
+   }
+  ]
+ },
+ {
+  "id": "06053847000110-1-000014-2026",
+  "publicado": "2026-12-02",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "160ace55781a649f09f63df134b99c8d972a07be057b06e2fadab4640c3138b9"
+   }
+  ]
+ },
+ {
+  "id": "06554802000120-1-000027-2026",
+  "publicado": "2026-12-10",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "e76ebd9638e00068a532ffd79280d0ed29c0c3cd330a00d6fdc2394f69ac26be"
+   }
+  ]
+ },
+ {
+  "id": "06896534000124-1-000047-2026",
+  "publicado": "2026-12-03",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "aa3688b317ff12e4c5d0be7c3ac6ef839501fcd0710ddbfe4bc761b5f296edea"
+   }
+  ]
+ },
+ {
+  "id": "07424905000138-1-000456-2026",
+  "publicado": "2026-12-03",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "5f4e0022a2635f68f704084863e48adaf03a67f9f1c2727e9ef9dc57fdb97683"
+   }
+  ]
+ },
+ {
+  "id": "07731102000126-1-000053-2026",
+  "publicado": "2026-12-04",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "3ea69f6ff75c37f0ae8d5a74be611dbd20a964b632d07bcf432f8b1a79f7a64c"
+   }
+  ]
+ },
+ {
+  "id": "07954480000179-1-028000-2026",
+  "publicado": "2026-12-08",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "dac9e606be05ee3ffc9428684443e7a2e7be3b05e67624bb60fda8d905d63899"
+   }
+  ]
+ },
+ {
+  "id": "07954605000160-1-001191-2026",
+  "publicado": "2026-12-07",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "e6fd5d30730996c5fb62159b2416682a1e1024d02b7e00bf4086691e8af9653d"
+   }
+  ]
+ },
+ {
+  "id": "08096604000195-1-000093-2026",
+  "publicado": "2026-12-07",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "3fbcc9a682ecd31b932316f852fa6f17337aa937d6f1eca92fccc8a677ba82ca"
+   }
+  ]
+ },
+ {
+  "id": "08148439000178-1-000063-2026",
+  "publicado": "2026-12-03",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "b600863319baed236c465232bcc3361cfe8b07806b9f6b85cb50ee0571f38719"
+   }
+  ]
+ },
+ {
+  "id": "08241754000145-1-000321-2026",
+  "publicado": "2026-12-10",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "f62d40746a5a13043a6026e8e2f2a2e52c5d84449cf6e12d4690649fcc2b0ffb"
+   }
+  ]
+ },
+ {
+  "id": "08290223000142-1-000167-2026",
+  "publicado": "2026-12-07",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "f294723ef905e143e9dbaa4430fdbd522be2354dc8cb8f41ea74d05c8c6f8545"
+   }
+  ]
+ },
+ {
+  "id": "08349060000126-1-000010-2026",
+  "publicado": "2026-12-01",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "bcaa8099684b4753d5df9fb4dc3dcdc3e1877b5a6fb76cf547637f821855b179"
+   },
+   {
+    "tipo": "Edital",
+    "sha256": "63c31d66dda45176001caa208e5710174a84ffc115035d2e9027ec905ab7a09c"
+   }
+  ]
+ },
+ {
+  "id": "08349086000174-1-000146-2026",
+  "publicado": "2026-12-08",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "9737023e8c9839948ed074cd9a41a115465a1f5336dc45674f7f46f3ca9e6a09"
+   }
+  ]
+ },
+ {
+  "id": "08739625000181-1-000121-2026",
+  "publicado": "2026-12-04",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "a7ffc7737627d9d8c9968ac70ea3b57cf3bc17842eefda32ed0c99f12fa58758"
+   }
+  ]
+ },
+ {
+  "id": "08885100000154-1-000335-2026",
+  "publicado": "2026-12-01",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "7217f072ed10034747f46044985ac10fd496767dd4872110ffd2c7c8d38f71ca"
+   }
+  ]
+ },
+ {
+  "id": "08993917000146-1-000280-2026",
+  "publicado": "2026-12-04",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "fc59b0161e970558f8ccfbb70a7b73a7bf16ebb4df38cfdc2326c6ce545343f4"
+   }
+  ]
+ },
+ {
+  "id": "09069709000118-1-000159-2026",
+  "publicado": "2026-12-01",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "db5b1151d92efc21400197b0e2d59d89c4796828528649e8f61a1bff066f8f7d"
+   }
+  ]
+ },
+ {
+  "id": "09069709000118-1-000164-2026",
+  "publicado": "2026-12-07",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "e7c9dd2ebc782d98442629dce012cdc27ed7c0ffb8bb05566370dc3a9feebc08"
+   }
+  ]
+ },
+ {
+  "id": "09226288000191-1-000028-2026",
+  "publicado": "2026-12-02",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "474fec1c5f25d68d80692711f9fb97c076b683ac0d419047ab64841a092eca84"
+   }
+  ]
+ },
+ {
+  "id": "10568451000183-1-000038-2026",
+  "publicado": "2026-12-03",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "5e04851225385b35e48e3773cbbc55941f34664866e9b7f8bd79e9c098e4b071"
+   }
+  ]
+ },
+ {
+  "id": "11040904000167-1-000134-2026",
+  "publicado": "2026-12-07",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "e8d4a87d058171f4c3129bac89874edae2074bd9135cef155781293aff88f4b6"
+   }
+  ]
+ },
+ {
+  "id": "11348570000193-1-000087-2026",
+  "publicado": "2026-12-01",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "5c10998bd248c0f2276d1e846f59e33daab4f95c8cafccd89c8dd956bb920627"
+   }
+  ]
+ },
+ {
+  "id": "11361201000130-1-000016-2026",
+  "publicado": "2026-12-01",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "ed145eb790298af7b9b7a7b76ec3dabb56cdfeba2356a0d6269cb8708f7c1156"
+   }
+  ]
+ },
+ {
+  "id": "11361243000171-1-000271-2026",
+  "publicado": "2026-12-01",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "7f493d176c58bff42ad54862c20145d8dc5d871445c635e6080ad2ceb4b4bc3f"
+   }
+  ]
+ },
+ {
+  "id": "11432780000165-1-000081-2026",
+  "publicado": "2026-12-03",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "8495b0550268b2cd42a2fa68de26d66a68b408fb7d8011ebc1fe7ca0da3285c3"
+   }
+  ]
+ },
+ {
+  "id": "11694100000181-1-000036-2026",
+  "publicado": "2026-12-10",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "2f16956c016ea503386a0d00186b1629df50080fad6d583eaea1a40aead4987f"
+   }
+  ]
+ },
+ {
+  "id": "11762196000178-1-000013-2026",
+  "publicado": "2026-12-01",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "e99adeeff2ef4326fdb75f269abf55bb3d423649f48aecdada6a8a217099db28"
+   },
+   {
+    "tipo": "Edital",
+    "sha256": "57875fd0c06054ede23ff1298be3c37e03ef420cd2dcb8a218a845e32337607d"
+   }
+  ]
+ },
+ {
+  "id": "13504675000110-1-000388-2026",
+  "publicado": "2026-12-07",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "30864b3efdb246456a12824feb67e0742a1344c60e0f24e0e6198d687f42eac7"
+   }
+  ]
+ },
+ {
+  "id": "13717277000181-1-000025-2026",
+  "publicado": "2026-12-07",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "6f7c82ec551bb30774133b0b4208cd06f3009da006047faef7eb769675772aae"
+   },
+   {
+    "tipo": "Edital",
+    "sha256": "9430171fe65cc646a5a7bf26e8c2fa423b995d3be40f8782579029cd3a6400d8"
+   }
+  ]
+ },
+ {
+  "id": "13798574000107-1-000106-2026",
+  "publicado": "2026-12-03",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "6727d62e1ba9c0db0d19db9a9b7542af12a6138aea21c00965aa42aa318d69c8"
+   }
+  ]
+ },
+ {
+  "id": "13805528000180-1-000267-2026",
+  "publicado": "2026-12-02",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "0a8f20957a70530c3cdcaf12dea93e5ccf25496369d6bfc31d84b9241c254f61"
+   },
+   {
+    "tipo": "Edital",
+    "sha256": "a595e71d072d4d063eb846083ed07fbcdb5219a5b892b3bb9c1e86c5521becc8"
+   },
+   {
+    "tipo": "Edital",
+    "sha256": "716645917b56b6f85093cca15ef9f016a7dbb500c11655b233ec6de8b09cc89b"
+   }
+  ]
+ },
+ {
+  "id": "13823697000142-1-000031-2026",
+  "publicado": "2026-12-07",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "0c56cd411fd9ba914518e43eb989babffb788956892fb1ffc575ea6d473a291b"
+   }
+  ]
+ },
+ {
+  "id": "13937032000160-1-000003-2027",
+  "publicado": "2026-12-03",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "3a2eb373e415fe87085846b0aa0c646476e45718361e8a6e5b5b8c81bc29de92"
+   }
+  ]
+ },
+ {
+  "id": "13937032000160-1-003220-2026",
+  "publicado": "2026-12-02",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "d89f89fe4b2c4111124405e6c7624a73491e2d87f3644d49aa653b47d1fdc1c8"
+   }
+  ]
+ },
+ {
+  "id": "13937032000160-1-003228-2026",
+  "publicado": "2026-12-03",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "24b1b50cad8be9bdae2d3cc84fc5f30112d92d42e0449f9e0a8ff1c1d6491d87"
+   }
+  ]
+ },
+ {
+  "id": "13937032000160-1-003245-2026",
+  "publicado": "2026-12-07",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "fe08fc53806025118aa427ca7e212c9b232a7e406b1ea14a212ca6201fbbb51d"
+   }
+  ]
+ },
+ {
+  "id": "14196703000141-1-000021-2026",
+  "publicado": "2026-12-04",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "3d0c21928d826612a49d3607334daa8562a85e451d79b6798c9cf5fe88f2b489"
+   }
+  ]
+ },
+ {
+  "id": "16866394000103-1-000126-2026",
+  "publicado": "2026-12-02",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "5587198858527bb0a168772154f724dac0f2e5fae66742a942e0ee33c5b15071"
+   },
+   {
+    "tipo": "Termo de Referência",
+    "sha256": "0aeb935bcfe857375be0244a6e18d1a70160d3e13fc2fff2d8176792d1d2717a"
+   }
+  ]
+ },
+ {
+  "id": "16978926000196-1-000042-2026",
+  "publicado": "2026-12-07",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "614581cacee6ea29b35088bc0c4cc0da5d4a399e90028b1aad2c807ee989c7b2"
+   }
+  ]
+ },
+ {
+  "id": "17590843000198-1-000021-2026",
+  "publicado": "2026-12-04",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "fba7dd47e411b64a52b62867a99d339c246b5ab9f8bf56882c7f79e8256e166f"
+   },
+   {
+    "tipo": "Edital",
+    "sha256": "7a3faba657e8343160e41dc9ce443bb08320f386a12674ff3ea362b0db4e32f0"
+   }
+  ]
+ },
+ {
+  "id": "17754185000122-1-000084-2026",
+  "publicado": "2026-12-07",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "aa66fd810405f78eb8011a7f2078f443cb0b4a88bb138197a5a23b499e153b54"
+   }
+  ]
+ },
+ {
+  "id": "17947649000117-1-000020-2026",
+  "publicado": "2026-12-01",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "51223a6e227bcf6d6b0ecb0947bcd765cb613f054088034fdb9ef2797c1ee8ce"
+   }
+  ]
+ },
+ {
+  "id": "18241745000108-1-000153-2026",
+  "publicado": "2026-12-01",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "1b186f75b1596856d2ad550c7762622d92581e9f2b77e84545fc5d903caa0b81"
+   }
+  ]
+ },
+ {
+  "id": "18308742000144-1-000125-2026",
+  "publicado": "2026-12-01",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "5b5cd41badef66240f132aeabcba62635c79e8017f3f53e9e684fe82e02a02d0"
+   },
+   {
+    "tipo": "Edital",
+    "sha256": "c284c3eade125491fef2aa8a252d4cfa074a11b5db175207b460f99181cf161c"
+   }
+  ]
+ },
+ {
+  "id": "18348094000150-1-000145-2026",
+  "publicado": "2026-12-10",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "94fdfb3c74a2384e3180e89fc3ec4fbd3f20051c1a52c6f637728e394bd5c008"
+   }
+  ]
+ },
+ {
+  "id": "18404749000160-1-000044-2026",
+  "publicado": "2026-12-07",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "0c3a4f8cfd3b87793b7726f87c33cd24416b8cc871d3c5424e1b67ff142d13d5"
+   }
+  ]
+ },
+ {
+  "id": "18431312000620-1-000600-2026",
+  "publicado": "2026-12-08",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "cf8e017b1beeaf28f6574297ca70b17fe0f1044c69fc999d9effa235a7ab9edd"
+   },
+   {
+    "tipo": "Edital",
+    "sha256": "5696df61b78d16e2166e17f466b3bfce6f99fc78f98eeeff59de0868f3e1edf1"
+   },
+   {
+    "tipo": "Edital",
+    "sha256": "dacdfec8bd2c47955241d0e3892c960f8ee948c8cf69a8187bdb99e2de5f0107"
+   },
+   {
+    "tipo": "Edital",
+    "sha256": "d37ca0ca67586e6fe69b0ca08393664cfed23e8711d09a9459619a07049ed34e"
+   }
+  ]
+ },
+ {
+  "id": "18585570000156-1-000084-2026",
+  "publicado": "2026-12-08",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "1970ea668f0a4945c37ded1874cea4f7d2b339830699063e2f269aaf8c5ec075"
+   }
+  ]
+ },
+ {
+  "id": "18659334000137-1-000682-2026",
+  "publicado": "2026-12-03",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "0f47a7ba3938e36a73b5edccceff70a6eb9ed945e118fc356f36269fc10824c2"
+   }
+  ]
+ },
+ {
+  "id": "18715425000142-1-000095-2026",
+  "publicado": "2026-12-04",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "07575c7ffde00e96655aa15c78e959476b133719e5b27c4a8afabbcdfe7469d4"
+   }
+  ]
+ },
+ {
+  "id": "20433216000158-1-000027-2026",
+  "publicado": "2026-12-04",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "6c4fa20607d944c9ade0159575f9724e35c2c74ba44643c76cda255380b2cf8b"
+   }
+  ]
+ },
+ {
+  "id": "22934889000117-1-000275-2026",
+  "publicado": "2026-12-01",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "cdc548dab12ebd7b47ad5f62a252965f6ac02eaeb2f8455423419cd02fd3d802"
+   }
+  ]
+ },
+ {
+  "id": "22980973000177-1-000247-2026",
+  "publicado": "2026-12-04",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "36a2400aa4f616b57d071a0e647cfadf1f79a0d8f0ae61250cdaf8039bd0d8b4"
+   },
+   {
+    "tipo": "Termo de Referência",
+    "sha256": "a682c79c753d6343a477f645acae6f0aecedb48d14d49424b1fb004af45a8f8c"
+   }
+  ]
+ },
+ {
+  "id": "23245806000145-1-000042-2026",
+  "publicado": "2026-12-04",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "8b944b2318833e30fa34743d41154b0b0dedf54aeed14372d1da032b534bfcd3"
+   }
+  ]
+ },
+ {
+  "id": "24039073000155-1-001404-2026",
+  "publicado": "2026-12-01",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "0116e57a3c7c99bf71a4428d73c66e5dc28c3fb4388aa1cc25c70bcbbce6f785"
+   }
+  ]
+ },
+ {
+  "id": "24082016000159-1-000767-2026",
+  "publicado": "2026-12-07",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "99320a3eb6c29ead0c746a5cd7a0409a54d30a0a6dbbc3cb126f890012ace8d8"
+   }
+  ]
+ },
+ {
+  "id": "24212862000146-1-000126-2026",
+  "publicado": "2026-12-01",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "2f7f2746f9cd58b4c4b0d696f55533f37cdce848504b51ab618220ab2a30df24"
+   },
+   {
+    "tipo": "Edital",
+    "sha256": "d33da83e8a33549f96cfe1dfb0e497d78ec661a05b7129740f1d977dcb3b5e06"
+   },
+   {
+    "tipo": "Edital",
+    "sha256": "cc9e1aea17cd8eb13a20aba90708e037c64c41cac94d54420dc0278108cc42f1"
+   },
+   {
+    "tipo": "Edital",
+    "sha256": "a3ea96421ab44c501d9fe558de829d3f4c3eb96657572f019a7daf130dbe13b5"
+   }
+  ]
+ },
+ {
+  "id": "24359333000170-1-000197-2026",
+  "publicado": "2026-12-07",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "410a11a61f914510f1fd3443e70568aca740780b38be207a498ff7d5e07d6fb7"
+   }
+  ]
+ },
+ {
+  "id": "24859316000100-1-000295-2026",
+  "publicado": "2026-12-02",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "f1216bf5061991984fb5dadb8fe68b5ce55fc3dd69ac51ed60495b5a37367aec"
+   },
+   {
+    "tipo": "Termo de Referência",
+    "sha256": "27e4e01ec275edd0e322672a11d5b3702cc46c6e183b49df85909fa598559ed8"
+   }
+  ]
+ },
+ {
+  "id": "25298788000195-1-000035-2026",
+  "publicado": "2026-12-03",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "ac5a5d471fb237cccc418724aa490793a17e6b718deb19007ad0eb9c7a2ce258"
+   }
+  ]
+ },
+ {
+  "id": "26989715000102-1-002010-2026",
+  "publicado": "2026-12-01",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "15a23bcb72f219ecf1905f6af9fe1aab606d6e8db6a16ae473ac341c91301476"
+   },
+   {
+    "tipo": "Termo de Referência",
+    "sha256": "f1a6bbd75ec6053a932ee3b643fada24925c290c2cc0fd35e9d66065fdf73ddc"
+   }
+  ]
+ },
+ {
+  "id": "27142694000158-1-000293-2026",
+  "publicado": "2026-12-07",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "48a446d212925f34035a6ebc1266699d981cba92529d82a13ede626f0f300aba"
+   }
+  ]
+ },
+ {
+  "id": "27165570000198-1-000146-2026",
+  "publicado": "2026-12-01",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "b258a9fdd5268a34a662bf352e8a4b526ada6b571195f87b63155f946c15a007"
+   }
+  ]
+ },
+ {
+  "id": "27167410000188-1-000705-2026",
+  "publicado": "2026-12-01",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "4d67e1bf0e5b25304e12933685cfd2feccfac636b713789de097e889435d5865"
+   }
+  ]
+ },
+ {
+  "id": "28151363000147-1-000036-2026",
+  "publicado": "2026-12-02",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "a5d1ee50e957d0b87c109d6b5271a7c65de2b1d36dd2b6d2d24bd490e33adca5"
+   },
+   {
+    "tipo": "Edital",
+    "sha256": "dd20391a650bfab67aa2840f99e440c4972aff550b35e4c83a6e38ef46d80a58"
+   }
+  ]
+ },
+ {
+  "id": "29138286000158-1-000084-2026",
+  "publicado": "2026-12-04",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "dbbdb355ee0e93c5d981f4ac069b500bbc0781cfbed221e4b51176a870465b9d"
+   }
+  ]
+ },
+ {
+  "id": "29999576000196-1-000013-2026",
+  "publicado": "2026-12-04",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "8864a1d1b64f31ab6b56b07cf99e4048b594bcce7711c76d1245bbc5b1fe8edc"
+   },
+   {
+    "tipo": "Termo de Referência",
+    "sha256": "81ccb59f245dac34e22987cf28775bf9fdff151551bb7d50a7ecea3afb062ced"
+   }
+  ]
+ },
+ {
+  "id": "30391653000100-1-000025-2026",
+  "publicado": "2026-12-01",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "ea6fb2aa2d73c5edb449df78343b52c86f179b87569c11e73cb1167da742771e"
+   }
+  ]
+ },
+ {
+  "id": "32556060000181-1-000043-2026",
+  "publicado": "2026-12-04",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "73d885677ac2dc109d1d1f89416a3b2ede5673063d99ad6b26169670612e190f"
+   }
+  ]
+ },
+ {
+  "id": "33457634000127-1-001300-2026",
+  "publicado": "2026-12-04",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "4bf855e6eeb0e8ba544b0c16f18f6b001f5317ac7fb59db59d100bdc6e470d4c"
+   },
+   {
+    "tipo": "Edital",
+    "sha256": "e5262b01f8ff85d4fb6fa8d410a94677d3d6d82c3ea2912aef11b5f3a5b99a63"
+   }
+  ]
+ },
+ {
+  "id": "35450790000191-1-000012-2026",
+  "publicado": "2026-12-01",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "879190ba3311d42456c9f0a81d56a15f9e72dbd0f8b1a653503695fc1da6b6ce"
+   },
+   {
+    "tipo": "Edital",
+    "sha256": "4123ab37c5b0f7022ae8ba8aa490243efdd2062aad776656bc58bd4f98482ebc"
+   }
+  ]
+ },
+ {
+  "id": "37115482000135-1-000085-2026",
+  "publicado": "2026-12-08",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "00820d8ffca1f07e14067d1420b4bedb62c0384447fd3446ee637ab8dcf09b8e"
+   },
+   {
+    "tipo": "Termo de Referência",
+    "sha256": "9c72460afcfb3bcb53908eed6e685cccac6796eb19e4891519e0e74f506dabd4"
+   }
+  ]
+ },
+ {
+  "id": "37344355000108-1-000048-2026",
+  "publicado": "2026-12-04",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "30a6c24f0ab426fdc2aaf3c402565c305157d38f4c3b3c7da06a756f0d6b5b6b"
+   },
+   {
+    "tipo": "Edital",
+    "sha256": "2a0f5fd12ff1b9c0c66335da502ad15a3dda72c648ebcc22f1ef4cd00228a792"
+   },
+   {
+    "tipo": "Edital",
+    "sha256": "45c1439ac3caf3e582191df7317ddc9d8005dfd68d79c809a962ede339b3f34e"
+   }
+  ]
+ },
+ {
+  "id": "42498600000171-1-005138-2026",
+  "publicado": "2026-12-01",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "88c2e5d3d83577a2733bea9ab209c4941552bda4984699655411c3ffd1b3c853"
+   }
+  ]
+ },
+ {
+  "id": "42774281000180-1-000088-2025",
+  "publicado": "2026-12-04",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "0da51aa6036c7f82a9ef45ee37832b960bca5690e3e3093bfa8d0734608d7327"
+   }
+  ]
+ },
+ {
+  "id": "42774281000180-1-000094-2026",
+  "publicado": "2026-12-07",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "da13052ec365c6829444860a8bf6815b57c64f9b7241a156addd9a01f4ed2ff9"
+   }
+  ]
+ },
+ {
+  "id": "42774281000180-1-000108-2026",
+  "publicado": "2026-12-07",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "a956ea4d8cf98eb3d3752cacea176e3e29d0efe1f1b97ea4f5a68a2705da2c7d"
+   }
+  ]
+ },
+ {
+  "id": "43465459000173-1-001622-2026",
+  "publicado": "2026-12-01",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "eadcdca8dda1d42ec0bbf70fd739cf99b4f040329ea7c7ffef453383a2475e33"
+   }
+  ]
+ },
+ {
+  "id": "43465459000173-1-001676-2026",
+  "publicado": "2026-12-08",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "5d224c8adf3dead3c3916d21067211d3de1e39091fa2286296c201160991468a"
+   }
+  ]
+ },
+ {
+  "id": "44229805000187-1-000082-2026",
+  "publicado": "2026-12-04",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "90422d963cf01a7966e518ee2ddce6187eadc5539b7ff70b80686ce564faacc3"
+   }
+  ]
+ },
+ {
+  "id": "44487930000197-1-000038-2026",
+  "publicado": "2026-12-04",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "1652ab4783c0a28aa717ea4ddde316a4262711544b6ed60c61abe40f95f991bb"
+   }
+  ]
+ },
+ {
+  "id": "44543999000190-1-000015-2026",
+  "publicado": "2026-12-07",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "7d6ddf9de719baf2208b53ee4f80bd6bcd17ad1d416fb500bd6ddf5bafc739ed"
+   }
+  ]
+ },
+ {
+  "id": "44556207000112-1-000066-2026",
+  "publicado": "2026-12-01",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "bca85475f8e998fc198a3b128f05d83471876ef7a7b47c460e84211abf284ad6"
+   }
+  ]
+ },
+ {
+  "id": "44837524000107-1-000071-2026",
+  "publicado": "2026-12-07",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "917e0b85bd83d873618d2963c052a834110d89794145c7ecc28b95fa441c858c"
+   },
+   {
+    "tipo": "Edital",
+    "sha256": "18f3250711ed7b03544354cb86cb530a2710f827f0084b8f7ad6ee39391368ac"
+   },
+   {
+    "tipo": "Edital",
+    "sha256": "4b25a2919832b45156b14ea8cb0bd4532bd6f308ca8838809a95d63eedf33683"
+   },
+   {
+    "tipo": "Edital",
+    "sha256": "1c9c1158503a74e743b76f7a92d1aabece56ce71bac9ed39f7f5195573042c39"
+   }
+  ]
+ },
+ {
+  "id": "44919918000104-1-000244-2026",
+  "publicado": "2026-12-01",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "ae88aeb4de2bf11af8860a840f72bee78e764e6e874afbfb848a4dc362cdeb80"
+   }
+  ]
+ },
+ {
+  "id": "44919918000104-1-000248-2026",
+  "publicado": "2026-12-01",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "c3d74ff4a84c330dd98cfe9b5455cb5cb9dab9a936b0edc9406247a11acde7e9"
+   }
+  ]
+ },
+ {
+  "id": "44919918000104-1-000249-2026",
+  "publicado": "2026-12-01",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "75972aa8c71225afef8a34a1e265aa616b07568db46beb821bc19ef6a7d96b9d"
+   }
+  ]
+ },
+ {
+  "id": "44935278000126-1-000206-2026",
+  "publicado": "2026-12-02",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "316052f5862ec151cf60dd63baff25f2e96c6006faea514d8bd85c196015b156"
+   }
+  ]
+ },
+ {
+  "id": "45122603000102-1-000720-2026",
+  "publicado": "2026-12-04",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "12321997ec13735712fcb97634f570911d62fa22603c7b06add67212e4b2eb3f"
+   }
+  ]
+ },
+ {
+  "id": "45226214000119-1-000528-2026",
+  "publicado": "2026-12-01",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "c3adbb8a4768f83c1f33e7568ec8af865ebd3bdfd894a2944c6ff7d7dc3720d9"
+   }
+  ]
+ },
+ {
+  "id": "45227337000174-1-000101-2026",
+  "publicado": "2026-12-07",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "c1d11f3326667d6221e6a234f99bbdc5e3176ad87c151ace27de3c5906ee5350"
+   }
+  ]
+ },
+ {
+  "id": "45279635000108-1-001045-2026",
+  "publicado": "2026-12-07",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "02e49e9ff5e316229176a25e7f03b24be9fa5a991e13f1fd14eec9f991acae7a"
+   }
+  ]
+ },
+ {
+  "id": "45318581000142-1-000117-2026",
+  "publicado": "2026-12-07",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "3c3e6159de1d00b5627fcaf17fd323975f260b53033bd7f1956fa1e35814c812"
+   }
+  ]
+ },
+ {
+  "id": "45374469000129-1-000037-2026",
+  "publicado": "2026-12-01",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "127534db8a74f6f9992bba3e2a0b4613f6aba0663e7c8878aa678ddc050d6cdc"
+   }
+  ]
+ },
+ {
+  "id": "45665890000199-1-000002-2026",
+  "publicado": "2026-12-02",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "43d05e0c71b11faae630c545e942b445a46a925c47e5c5313c28deaaa06236a4"
+   }
+  ]
+ },
+ {
+  "id": "45774064000188-1-000344-2026",
+  "publicado": "2026-12-01",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "0c08775f1eaae163660b344f14762e2fe2a2f1dc7b3642c79b22add60bf546c2"
+   }
+  ]
+ },
+ {
+  "id": "46137410000180-1-000868-2026",
+  "publicado": "2026-12-04",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "f6b582c15bf16b281fdfb38b0cca4c39febfb25629e6a9ffbf80b779c06bcc09"
+   }
+  ]
+ },
+ {
+  "id": "46200846000176-1-012384-2026",
+  "publicado": "2026-12-07",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "4ebb5f237ad7245267c48261be6568acbaf37595c53e12f83cea2039a4c3778c"
+   },
+   {
+    "tipo": "Edital",
+    "sha256": "96ab9eaba24db5a05e7d58d22c1911b96dea0d01bc9b582ffe0f80834a6c9aa2"
+   },
+   {
+    "tipo": "Edital",
+    "sha256": "90e740fc7d888d5486696d2edecf49f7f80bd7c03d2eb191e37da73c6bf37e74"
+   }
+  ]
+ },
+ {
+  "id": "46374500000194-1-010044-2026",
+  "publicado": "2026-12-02",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "1f13ac61cfa7c7eefbd8339eb191cd6963c66e7634414e46a505ffba44639dad"
+   }
+  ]
+ },
+ {
+  "id": "46374500000194-1-010084-2026",
+  "publicado": "2026-12-02",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "6f14dbc5251c676243e53c62013696104362e5f21bd15d57972e3a00a1b271e4"
+   },
+   {
+    "tipo": "Edital",
+    "sha256": "ff95a7cee9dcb3b74e174ce26c91a616c6b53031a71f2f24bf5faa5c384d07aa"
+   }
+  ]
+ },
+ {
+  "id": "46374500000194-1-010147-2026",
+  "publicado": "2026-12-04",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "4c4739b6f3edafd8de08119d951b47becad4980bafe670e54f7e34b358e6f809"
+   },
+   {
+    "tipo": "Termo de Referência",
+    "sha256": "a9f95eaca449fa28077f4d051c9dc42286d8cbd299f7d0362c6928f707252575"
+   }
+  ]
+ },
+ {
+  "id": "46374500000194-1-010172-2026",
+  "publicado": "2026-12-04",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "f8805d3ea074213160bcf4777611ded75edf75aec17c09debd16caf0240a5ee2"
+   }
+  ]
+ },
+ {
+  "id": "46374500000194-1-010312-2026",
+  "publicado": "2026-12-10",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "ad64d1695c0b049459e8239cccbacb30a37c7459c5437333427f4758f24c0663"
+   }
+  ]
+ },
+ {
+  "id": "46377800000127-1-005179-2026",
+  "publicado": "2026-12-01",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "3fa26c6717ed38602a1c9b7dbc79458a349a11212e20cae3bb150f7aaab529dd"
+   }
+  ]
+ },
+ {
+  "id": "46377800000127-1-005221-2026",
+  "publicado": "2026-12-07",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "eb2e60874e81d9971f8ffffc4b88db91a6bb622a79ad3dea9258b2539d5eaa05"
+   }
+  ]
+ },
+ {
+  "id": "46523056000121-1-000170-2026",
+  "publicado": "2026-12-08",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "cb39a4524f7b19af54fdbf854714dd8dbcbbe6ca7782b390a44c388599a95f53"
+   }
+  ]
+ },
+ {
+  "id": "46578498000175-1-000434-2026",
+  "publicado": "2026-12-01",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "c4fc67e83d77122e13120799c48e8fc52498319efc1c7f33234b2a25723d40e1"
+   }
+  ]
+ },
+ {
+  "id": "46578498000175-1-000452-2026",
+  "publicado": "2026-12-03",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "8ba53d3f964246d00de77327c9716b9296626f12fc0e09a8385a5862951d0b56"
+   }
+  ]
+ },
+ {
+  "id": "46611117000102-1-000053-2026",
+  "publicado": "2026-12-01",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "836b2b9a16646a40d29c83ab8f53c713b98fc7b2558c9d67fd6a526680a18986"
+   }
+  ]
+ },
+ {
+  "id": "46634291000170-1-001367-2026",
+  "publicado": "2026-12-03",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "b799decd6998f3190f7e9b550984342c61630c6b4fca0a56621556f17580f7f0"
+   }
+  ]
+ },
+ {
+  "id": "46634440000100-1-000326-2026",
+  "publicado": "2026-12-02",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "c921b3c7523b998e24a87028b69f6f7fba152d3339b55a795560cf311b35242a"
+   }
+  ]
+ },
+ {
+  "id": "49528110000110-1-000011-2026",
+  "publicado": "2026-12-03",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "af35b120edecb7aa40e0f18230840be9f3af97e1528d3e0d53a269bcdccb612f"
+   }
+  ]
+ },
+ {
+  "id": "49576416000141-1-000386-2026",
+  "publicado": "2026-12-07",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "099d32733d9ae1d52bb3421c67cb71a51f9f77dffbe3549371e91be765b1391a"
+   }
+  ]
+ },
+ {
+  "id": "50015304000109-1-000135-2026",
+  "publicado": "2026-12-01",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "5c978c50ee0d74b052e9ec2903c3039f0da637c711e97fc8b2702cdc283fd436"
+   },
+   {
+    "tipo": "Edital",
+    "sha256": "9c487e8999b9127771fdd847215b5198b82bb65e608dfe5bb9e5b6a7f1c13590"
+   }
+  ]
+ },
+ {
+  "id": "51174001000193-1-000396-2026",
+  "publicado": "2026-12-01",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "8089ae4b1f5656b77158e0662445f352691e20ad880301eb5faca4a4b8afb64e"
+   },
+   {
+    "tipo": "Termo de Referência",
+    "sha256": "3ac41421b469c5c1c44fa01bc7ce4f78196397675a96a4b29156db81bd037d17"
+   }
+  ]
+ },
+ {
+  "id": "51174001000193-1-000397-2026",
+  "publicado": "2026-12-01",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "a1325ab191721990200bbd3ac59bdeb697dca782623a14578811db89ff15d1b2"
+   },
+   {
+    "tipo": "Termo de Referência",
+    "sha256": "fa123cf1740cabefeb780be7100dea0d21aa0b4c96bd2ffb88db6a6042e99d6b"
+   }
+  ]
+ },
+ {
+  "id": "53970845000176-1-000027-2026",
+  "publicado": "2026-12-07",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "336cfe914e8fe812e8185f4103434939a064e1887e5bf8ae943c1b5d0254dd85"
+   }
+  ]
+ },
+ {
+  "id": "56023443000152-1-000775-2026",
+  "publicado": "2026-12-01",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "dbe760fef4662d567466c5ad88b5deeb0f67cb7eb9eff599203368f0996dcbf8"
+   }
+  ]
+ },
+ {
+  "id": "56023443000152-1-000796-2026",
+  "publicado": "2026-12-04",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "ddf4a8834c77464b74b761a4ed00ca34f9d9d29ca3e314f08a1639a41e51678a"
+   }
+  ]
+ },
+ {
+  "id": "59858134000190-1-000028-2026",
+  "publicado": "2026-12-01",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "ca3641e6699143709a152c16bd66ef16b4f485c919b9c56ec015dafa89f066c1"
+   }
+  ]
+ },
+ {
+  "id": "60448040000122-1-000792-2026",
+  "publicado": "2026-12-04",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "866c12921476a5ec7f1a4d3bd3f435f5368e3194fbd4c4d5da477455ae085dac"
+   }
+  ]
+ },
+ {
+  "id": "60592916000100-1-000010-2026",
+  "publicado": "2026-12-07",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "01fae2add8bee3ad483132d910382b6f717ba502a88c304596a6dece34f7509a"
+   }
+  ]
+ },
+ {
+  "id": "62070362000106-1-000008-2027",
+  "publicado": "2026-12-08",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "0e711e2dfa72bd62bcc0618426a55a4423c8ac6141b374b4835fd891f4f963af"
+   }
+  ]
+ },
+ {
+  "id": "63025530000104-1-004823-2026",
+  "publicado": "2026-12-01",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "34ccc3c07a40effce21859760fd0fea2e0b9de18f35ae117799845784c6905b9"
+   }
+  ]
+ },
+ {
+  "id": "65712069000193-1-000009-2026",
+  "publicado": "2026-12-10",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "f87ebc495e5a08668e0fe066aca1224b6912dc4ccc23c6369976a8066c1a0eaa"
+   }
+  ]
+ },
+ {
+  "id": "65712077000130-1-000045-2026",
+  "publicado": "2026-12-01",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "078e0204ac9c5bd923201c6ad159cda0d775bfcac6bc5c344697c6c7ca1d5147"
+   }
+  ]
+ },
+ {
+  "id": "68008895000144-1-000058-2026",
+  "publicado": "2026-12-08",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "c6afbb93ff30bb1f9d702271c45f0cb00497516042ccd675e8108737d17d8d2f"
+   }
+  ]
+ },
+ {
+  "id": "75731000000160-1-000146-2026",
+  "publicado": "2026-12-02",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "5883dc4715712aa42eb698ae277ff08e96ff7f9c911e7ea4a0f64f2c84bda982"
+   }
+  ]
+ },
+ {
+  "id": "75743377000130-1-000005-2027",
+  "publicado": "2026-12-07",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "0f3f1e3100aacbb1d2343c08a40755aefbed11d7305b559a0929678f4ca9ec29"
+   }
+  ]
+ },
+ {
+  "id": "75832170000131-1-000097-2026",
+  "publicado": "2026-12-01",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "af207743910e3713be934930f3e8a57ade749411edf67e4e25e8af4b86802e1b"
+   }
+  ]
+ },
+ {
+  "id": "76105519000104-1-000299-2026",
+  "publicado": "2026-12-01",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "41a61cc6cee5dbf111c7b298329321f04ffcb471f16d635c2eaa93028d760e20"
+   }
+  ]
+ },
+ {
+  "id": "76105535000199-1-000391-2026",
+  "publicado": "2026-12-08",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "2170e2ec1d02c2822cb8a0939eaa347d3e869c85c200118a57a9cfe02c38e5be"
+   }
+  ]
+ },
+ {
+  "id": "76175918000133-1-000052-2026",
+  "publicado": "2026-12-01",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "956c648d791dc871b2597a3ae941a22653cee46431c545bf8334506e92468939"
+   }
+  ]
+ },
+ {
+  "id": "76178011000128-1-000136-2026",
+  "publicado": "2026-12-08",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "ce38ebfbdb98f66eddf0af1b5a25b3d17be9f201debfd33ced501ccbf612e6b6"
+   }
+  ]
+ },
+ {
+  "id": "76205970000195-1-000159-2026",
+  "publicado": "2026-12-01",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "8deb33da02c3cdf62ea308b47737ce62a108be0e84347053b9c071cbace1ad5b"
+   }
+  ]
+ },
+ {
+  "id": "76206499000150-1-000239-2026",
+  "publicado": "2026-12-07",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "14e93ee42119c35c2379df42b33fe47034972357bceabb6506b6f201508ed2c0"
+   }
+  ]
+ },
+ {
+  "id": "76245034000108-1-000451-2026",
+  "publicado": "2026-12-02",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "4c47a1b7287da01e32a49038518b512b77803aeb3d15ae749ecf890bcca4aae2"
+   }
+  ]
+ },
+ {
+  "id": "76285345000109-1-000320-2026",
+  "publicado": "2026-12-04",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "b70d6126ccadd75d67947dfccb0ce0ac17804e4f0741dfa010962eefe52eb319"
+   }
+  ]
+ },
+ {
+  "id": "76290659000191-1-000118-2026",
+  "publicado": "2026-12-01",
+  "documentos": [
+   {
+    "tipo": "Termo de Referência",
+    "sha256": "92935ee9ecfc40e2c305084df195bbeb9a06838cd51bedeaa0eb969f4fb49454"
+   },
+   {
+    "tipo": "Edital",
+    "sha256": "220a8331f16029a601441913bf00ae2934a402e25a8aafc80d36a1730e80086f"
+   }
+  ]
+ },
+ {
+  "id": "76977768000181-1-000225-2026",
+  "publicado": "2026-12-01",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "3380677a89b94ea7dc69587a8ac4cf495459c5c37e8a0cee8d22a363ef39fb18"
+   },
+   {
+    "tipo": "Edital",
+    "sha256": "96fe6f173d271ca7443df6ce796f2457801437bd16069e52c2fad79beed7426e"
+   },
+   {
+    "tipo": "Edital",
+    "sha256": "706c1fb105216d739833e85da6129da4a0588c0102f4b56c41e71917d25c020c"
+   }
+  ]
+ },
+ {
+  "id": "78101821000101-1-000217-2026",
+  "publicado": "2026-12-03",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "e23d1ff9f84481a8f1ce5bd2a7235006741e25d58d8298f69071f9d77c4ac169"
+   },
+   {
+    "tipo": "Edital",
+    "sha256": "72c36e059e383357081d7f555931d309a6227b599b9650d370202c451be5789f"
+   },
+   {
+    "tipo": "Edital",
+    "sha256": "f251ebc37d2e75748aff3eee7e0e305c9f59e7a499c75be60224bf9004185e3c"
+   },
+   {
+    "tipo": "Edital",
+    "sha256": "5a77f9d24427b3be15bc8a59725176b8dcfe603259a7f783221a6881983f10fa"
+   }
+  ]
+ },
+ {
+  "id": "78200482000110-1-000328-2026",
+  "publicado": "2026-12-01",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "358368b332887b4b3e85a42d219fdd6154d0e5ea3bb9568ba051e1cfa51f97e7"
+   }
+  ]
+ },
+ {
+  "id": "80620172000105-1-000247-2026",
+  "publicado": "2026-12-01",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "e95a58ebe1bf05b81eec46fb7d9825f4b7d34ff21925b9ed84ac9296788ec20d"
+   },
+   {
+    "tipo": "Termo de Referência",
+    "sha256": "ab510511a081f05da7460486f2811c291f25675b8dc96329799d6366c9e3a00d"
+   }
+  ]
+ },
+ {
+  "id": "82815481000158-1-000121-2026",
+  "publicado": "2026-12-01",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "2000fba15748b879e89de5a2df4d55f9cd8d5dea15ac777d10a8aa46fd2e3f83"
+   }
+  ]
+ },
+ {
+  "id": "82892290000190-1-000117-2026",
+  "publicado": "2026-12-04",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "9463c638eff9158e5fa3be98ce997b5eb6aff5559a4873b2875471fcfb7be742"
+   },
+   {
+    "tipo": "Edital",
+    "sha256": "83784a3cd1311e49402473ef6731e31ae6fc52272209b4c92470a5619570a16c"
+   }
+  ]
+ },
+ {
+  "id": "82951344000140-1-000159-2026",
+  "publicado": "2026-12-07",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "f32a3808a762484355b16c5b6b5332b8fcfadb0e17a930c92a66cce063dccc9f"
+   }
+  ]
+ },
+ {
+  "id": "83009860000113-1-000320-2026",
+  "publicado": "2026-12-02",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "72113588eac8d3cacad4facf7c9725665d02da96648d3df9922648d6de07d8f7"
+   }
+  ]
+ },
+ {
+  "id": "83026781000110-1-000344-2026",
+  "publicado": "2026-12-08",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "88a59583bb4b12061d0113c0923268d45df5119464da5fc412b29378ceaf5aa9"
+   }
+  ]
+ },
+ {
+  "id": "83334698000109-1-000049-2026",
+  "publicado": "2026-12-02",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "a2413ac116508dd8103f63b235c684941fd0bc9745edef767016e3dfdce1e56e"
+   }
+  ]
+ },
+ {
+  "id": "83779462000186-1-000134-2026",
+  "publicado": "2026-12-02",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "11566e0a8bf46132cc88a7ea8ca47a08bc65359ebc8bc2c0bf3bd7d66c25d2ea"
+   },
+   {
+    "tipo": "Edital",
+    "sha256": "c834a130d2d90d1ebace7356e06da9a49a819a5da9feb6309e6a85c43237a8e0"
+   },
+   {
+    "tipo": "Termo de Referência",
+    "sha256": "188b902b645f93c65d6a560447a864ddf04528fc0d9b5eb0a0893e1f6bc181cf"
+   }
+  ]
+ },
+ {
+  "id": "83878892000155-1-000214-2026",
+  "publicado": "2026-12-02",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "b9a7a697e5e5e0ed64e145b729c8c6c8a1ba3d7420086aee887f7456fb53bacc"
+   }
+  ]
+ },
+ {
+  "id": "83878892000155-1-000217-2026",
+  "publicado": "2026-12-07",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "69bc9629c8f73a5fda6a045e97acbc31b4b8027fd5c07263106c5b587dadd18a"
+   }
+  ]
+ },
+ {
+  "id": "83900969000146-1-000042-2026",
+  "publicado": "2026-12-02",
+  "documentos": [
+   {
+    "tipo": "Termo de Referência",
+    "sha256": "3f8ef2b5cc738a8f8889a7cb2265b6d2f5925ffbdaef9a167f7fded36cc13d09"
+   },
+   {
+    "tipo": "Edital",
+    "sha256": "0133eb8b356f589eecf3f9188a8a9566b0ec15f25ec51ab11f2ca8901b21cb4e"
+   }
+  ]
+ },
+ {
+  "id": "87455531000157-1-000422-2026",
+  "publicado": "2026-12-01",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "53b3ebd0eaa3733149ea3389e9064e5a8081ebae5a91660af3e6e9ac187f7ce1"
+   }
+  ]
+ },
+ {
+  "id": "87572079000103-1-000428-2026",
+  "publicado": "2026-12-07",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "b9fae863c55afe5cae1c2ae9dec511fa3796e85bf605e40c8d5bbab67e906232"
+   },
+   {
+    "tipo": "Termo de Referência",
+    "sha256": "6c33edcdd4b47f5f00cb1bc6a8e5fcce26589debeed26b0b5fe4367694d9b8bf"
+   }
+  ]
+ },
+ {
+  "id": "87897740000150-1-000229-2026",
+  "publicado": "2026-12-04",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "eea67aaf8588cc167c097c051ff3eed04c0981b8cd1f2dc1f6b3e93a5371f660"
+   },
+   {
+    "tipo": "Edital",
+    "sha256": "eaa7d6e332b76fff603cf52f5f109956a60101697c3475e76552498eeb327044"
+   }
+  ]
+ },
+ {
+  "id": "87958658000199-1-001253-2026",
+  "publicado": "2026-12-07",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "c90b7ae281e8bbb770d1075cef3db6c796401880a23e1f2d317a5e214fcdbb95"
+   },
+   {
+    "tipo": "Edital",
+    "sha256": "7540f1f210e5a8e2f88bad5f0a0b9a64a5600f5443766ae51ad43ed4c37b98d2"
+   }
+  ]
+ },
+ {
+  "id": "87990800000185-1-000002-2027",
+  "publicado": "2026-12-07",
+  "documentos": [
+   {
+    "tipo": "Termo de Referência",
+    "sha256": "d66d29ebb5cf441d2ff7a5ceff47a7090c2e41b9dcb690d1b6c121bdc1961bb2"
+   },
+   {
+    "tipo": "Edital",
+    "sha256": "9aaeb528c9e4fe83785822be1e8e6a838bfac8c9bc08cdd7e3daee71374d0896"
+   }
+  ]
+ },
+ {
+  "id": "88124961000159-1-000146-2026",
+  "publicado": "2026-12-04",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "cdc7aaffb9740bd3f51a6917ad8602db4c7bac3022b6051934b4b82f1e2fbd26"
+   }
+  ]
+ },
+ {
+  "id": "88141460000180-1-000307-2026",
+  "publicado": "2026-12-07",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "d9f8f229cb400548e7525973ceb7b27a833535206432aa4076f47cb14016fe8a"
+   }
+  ]
+ },
+ {
+  "id": "88150495000186-1-000520-2026",
+  "publicado": "2026-12-01",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "6a8e882e0e4845b2056ac105b060d6ce8405d6d7cece728faae1e52cf12a6eba"
+   },
+   {
+    "tipo": "Termo de Referência",
+    "sha256": "69e8708f26bb6b197e1dbf69a36d3a2477593fea72f9a6c80dfc043da46bdbfb"
+   }
+  ]
+ },
+ {
+  "id": "88488358000156-1-000147-2026",
+  "publicado": "2026-12-04",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "8eaf17f1aee9cb314ab9a754ae7ad310a8d51e41b7441ea478b2057dfbf9df6c"
+   }
+  ]
+ },
+ {
+  "id": "91342667000128-1-000032-2026",
+  "publicado": "2026-12-04",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "8631ec289eec8b8a7ea73da782ca8e93d18a91cf1caa32612b8406dc2f479b77"
+   }
+  ]
+ },
+ {
+  "id": "92411099000132-1-000074-2026",
+  "publicado": "2026-12-03",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "6e434dff16b85a9d34500b4c2b798827b63f3e9a087db7cd6e5b343ef957812f"
+   }
+  ]
+ },
+ {
+  "id": "92787118000120-1-001138-2026",
+  "publicado": "2026-12-02",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "8fd82bfdbf6281dac0bbb9546eac2c16d471679c014599b9959301d2b2b3dcb9"
+   }
+  ]
+ },
+ {
+  "id": "92963560000160-1-001601-2026",
+  "publicado": "2026-12-02",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "670f853469043182303d54052ac65d01ace3d3cee87ef8a623fcfdf75bf727e7"
+   },
+   {
+    "tipo": "Edital",
+    "sha256": "6e10f23edf9decd73e628932019c4084d45e12c94607ecdc6b8739c7c5b5a23f"
+   },
+   {
+    "tipo": "Edital",
+    "sha256": "ac7ffcc6930befbdfc07b3ad05e3753846e8815576af4ffa2cd7f39a3eadc268"
+   },
+   {
+    "tipo": "Termo de Referência",
+    "sha256": "6176967c854e403fed850b1867b0419903e5a487875c7d8577a70d846f80072d"
+   }
+  ]
+ },
+ {
+  "id": "95440517000108-1-000350-2026",
+  "publicado": "2026-12-07",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "cfe42a9eb1f13859773202e6798e3495982ae4b745b69dfac688147292a5786e"
+   }
+  ]
+ },
+ {
+  "id": "95589271000130-1-000120-2026",
+  "publicado": "2026-12-07",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "34f77430c4af40d46bb92fc82c08e647b96eef0235c04ffe79af8a2be0dcfb05"
+   }
+  ]
+ },
+ {
+  "id": "95778056000188-1-000083-2026",
+  "publicado": "2026-12-01",
+  "documentos": [
+   {
+    "tipo": "Edital",
+    "sha256": "0544dadeb5df2110277609f578d9b811c397a630daf01d1d41e756522f7178a6"
+   },
+   {
+    "tipo": "Edital",
+    "sha256": "413deb4395e28f68b4a409847e421e578e1302535eea588bdbfa8321f41c544f"
+   }
+  ]
+ },
+ {
+  "id": "95990198000104-1-000131-2026",
+  "publicado": "2026-12-01",
+  "documentos": [
+   {
+    "tipo": "Termo de Referência",
+    "sha256": "960032979777c21f40ca183f7b095909c4cc1a82c8d7cbc39a2048252932faba"
+   },
+   {
+    "tipo": "Edital",
+    "sha256": "5a8a545568d384969032a8cc9e3bf1fcec6d7e2a22adf668fa89dc6daa742a17"
+   }
+  ]
+ },
+ {
+  "id": "96291141000180-1-008530-2026",
+  "publicado": "2026-12-08",
+  "documentos": [
+   {
+    "tipo": "Termo de Referência",
+    "sha256": "6eec90d6b64256462803e288d5f253aa44e4d5a3ad48843f754bdd43ef9d8b14"
+   },
+   {
+    "tipo": "Edital",
+    "sha256": "6a1be355f05a8e81b44e880e4c89a5bc59ea36e81de64d5a4836e9354e6c46c6"
+   }
+  ]
+ }
+]

@@ -1,0 +1,5 @@
+concordam       24 casos | primeira certa 23/24 | segunda certa 23/24
+discordam        1 casos | primeira certa True/1 | segunda certa False/1
+só a primeira   12 casos | primeira certa 11/12 | segunda certa 0/12
+só a segunda     4 casos | primeira certa 0/4 | segunda certa 4/4
+nenhuma          8 casos | primeira certa 6/8 | segunda certa 6/8
