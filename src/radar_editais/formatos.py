@@ -50,15 +50,15 @@ def contem_valor(texto: str, v: float | Decimal) -> bool:
 def padrao_data(d: datetime) -> re.Pattern[str]:
     ano = rf"(?:{d.year // 100:02d})?{d.year % 100:02d}"
     mes = rf"0?{d.month}"
+    extenso = rf"{MESES[d.month - 1]}\s+de\s+{d.year // 1000}\.?{d.year % 1000:03d}"
     return re.compile(
-        rf"(?<!\d)0?{d.day}(?:\s*[/.-]\s*{mes}\s*[/.-]\s*{ano}(?!\d)|\s*[ºo°]?\s+de\s+{MESES[d.month - 1]}\s+de\s+{d.year})",
-        re.I,
-    )
+        rf"(?<!\d)0?{d.day}(?:\s*[/.-]\s*{mes}\s*[/.-]\s*{ano}(?!\d)|\s*[ºo°]?\s+de\s+{extenso})", re.I)
 
 
+# Ano com ponto só vale por extenso: entre números, "2.026" é código orçamentário ("10.12.2.026").
 _DATA = re.compile(
     r"(?<!\d)(\d{1,2})\s*[/.-]\s*(\d{1,2})\s*[/.-]\s*(\d{4}|\d{2})(?!\d)"
-    rf"|(?<!\d)(\d{{1,2}})\s*[ºo°]?\s+de\s+({'|'.join(MESES)})\s+de\s+(\d{{4}})", re.I)
+    rf"|(?<!\d)(\d{{1,2}})\s*[ºo°]?\s+de\s+({'|'.join(MESES)})\s+de\s+(\d\.?\d{{3}})", re.I)
 _HORA = r"(?<![\d/.,-])([01]?\d|2[0-3])\s*(?:h(?:oras)?|:)\s*([0-5]\d)?"
 _HORA_DEPOIS = re.compile(_HORA, re.I)
 _HORA_ANTES = re.compile(_HORA + r"\s*(?:m(?:in)?\.?|h(?:oras)?)?\s*(?:/|-|,|do\s+dia|de|em)?\s*$", re.I)
@@ -77,7 +77,7 @@ def datas_com_fim(texto: str) -> list[tuple[datetime, int]]:
         antes = texto[achadas[i - 1].end() if i else 0: m.start()][-30:]
         h = _HORA_DEPOIS.search(depois.split("\n")[0]) or _HORA_ANTES.search(antes) or _HORA_DEPOIS.search(depois)
         dia, mes, ano = (m[1], m[2], m[3]) if m[1] else (m[4], MESES.index(m[5].lower()) + 1, m[6])
-        ano = int(ano)
+        ano = int(ano.replace(".", ""))
         if ano < 100:
             ano += 1900 if ano >= 69 else 2000  # o mesmo corte do %y de strptime
         try:

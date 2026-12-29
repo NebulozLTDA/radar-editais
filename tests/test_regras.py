@@ -47,3 +47,9 @@ def test_data_de_norma_antiga_nao_e_prazo(norma):
 def test_prazo_com_grafia_incomum_nao_quebra(data):
     r = extrair([f"abertura em {data}, às 9h"], "prazo_propostas")
     assert (r.valor, r.citacao) == ("01/12/2026 09:00", f"abertura em {data}")
+
+
+def test_prazo_com_ponto_no_ano():
+    capa = "ABERTURA DA SESSÃO: 18 DE DEZEMBRO DE 2.026, ÀS 09H. DOTAÇÃO ORÇAMENTÁRIA •Unidade: 02.05.00"
+    r = extrair([capa], "prazo_propostas")
+    assert (r.valor, r.citacao) == ("18/12/2026 09:00", "ABERTURA DA SESSÃO: 18 DE DEZEMBRO DE 2.026")
