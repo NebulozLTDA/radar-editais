@@ -26,3 +26,24 @@ def test_registro_de_precos():
 
 def test_sem_resposta():
     assert extrair(["orçamento sigiloso"], "valor_total") is None
+
+
+CONAMA = "limites máximos de ruídos fixados nas Resoluções CONAMA n° 1, de 11/02/1993"
+
+
+@pytest.mark.parametrize("norma", [
+    CONAMA, "limites da Resolução nº 1, de 11/02/93", "limite da Portaria nº 3.214, de 8 de junho de 1978",
+    "limite de faturamento da LC nº 123, de 14/12/2006", "abertura conforme a Lei nº 14.133, de 1º de abril de 2021"])
+def test_data_de_norma_antiga_nao_e_prazo(norma):
+    assert extrair([norma], "prazo_propostas") is None
+    r = extrair([norma, CAPA], "prazo_propostas")
+    assert (r.valor, r.indice) == ("18/12/2026 08:01", 1)
+    r = extrair([f"{norma}. Propostas até 18/12/2026 às 9h"], "prazo_propostas")
+    assert r.valor == "18/12/2026 09:00"
+    assert r.citacao.endswith("Propostas até 18/12/2026")
+
+
+@pytest.mark.parametrize("data", ["1 º de dezembro de 2026", "01/12/0026"])
+def test_prazo_com_grafia_incomum_nao_quebra(data):
+    r = extrair([f"abertura em {data}, às 9h"], "prazo_propostas")
+    assert (r.valor, r.citacao) == ("01/12/2026 09:00", f"abertura em {data}")

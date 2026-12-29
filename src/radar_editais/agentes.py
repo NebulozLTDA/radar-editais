@@ -196,6 +196,8 @@ def _ler_resposta(campo: Campo, e: Extracao, trecho: str) -> str:
         d = lidas[-1]  # em "de 25/11 até 10/12" o prazo é a última
         if not formatos.padrao_data(d).search(e.citacao):
             raise Reprovado("a citação não contém a data")
+        if not regras.pode_ser_prazo(d):
+            raise Reprovado("essa data é antiga demais para ser o prazo; deve ser a de uma lei citada")
         if _e_inicio_do_prazo(e.citacao, trecho, d):
             raise Reprovado("essa é a data de início do recebimento, não a data limite")
         return formatos.escrever_data(d)

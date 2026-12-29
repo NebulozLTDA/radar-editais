@@ -7,11 +7,13 @@ linha de base que o LLM precisa superar (evals/extracao.py).
 import re
 from collections.abc import Callable
 from dataclasses import dataclass
+from datetime import date, datetime
 
 from . import formatos
 
 CAMPOS = ("valor_total", "prazo_propostas", "processo", "modo_disputa", "registro_de_precos")
 INICIO = 6000  # caracteres: a capa e o preâmbulo
+LEI_DO_PNCP = date(2021, 4, 1)  # a Lei 14.133 criou o PNCP: nenhum edital de lá tem prazo até esse dia
 
 
 @dataclass(frozen=True)
@@ -36,11 +38,17 @@ def _primeiro(textos: list[str], achar: Callable[[str], tuple[str, str] | None])
     return None
 
 
+def pode_ser_prazo(d: datetime) -> bool:
+    """Data antiga perto de "limite" ou "abertura" é a de uma norma citada: "Resolução n° 1, de 11/02/1993"."""
+    return d.date() > LEI_DO_PNCP
+
+
 def _data(t: str) -> tuple[str, str] | None:
     for m in _ROTULO_DATA.finditer(t):
         janela = t[m.end(): m.end() + 150]
-        if d := formatos.ler_data(janela):
-            return formatos.escrever_data(d), t[m.start(): m.end() + formatos.padrao_data(d).search(janela).end()]
+        for d, fim in formatos.datas_com_fim(janela):
+            if pode_ser_prazo(d):
+                return formatos.escrever_data(d), t[m.start(): m.end() + fim]
     return None
 
 
