@@ -1,0 +1,31 @@
+name: testes
+on: pull_request
+permissions:
+  contents: read
+concurrency:
+  group: testes-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  testes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    services:
+      banco:
+        image: pgvector/pgvector:pg16  # a mesma do docker-compose.yml
+        env:
+          POSTGRES_USER: radar
+          POSTGRES_PASSWORD: radar
+          POSTGRES_DB: radar
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U radar"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    env:
+      # Sem esta variável os testes de busca são pulados em silêncio
+      RADAR_BANCO_TESTE: postgresql://radar:radar@localhost:5432/radar
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v7
+      - run: uv run --locked pytest -ra

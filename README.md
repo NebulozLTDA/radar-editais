@@ -142,8 +142,9 @@ RADAR_BANCO_TESTE=postgresql://... uv run pytest
 
 ### Proteção contra piora
 
-Todo pull request passa pelo [Portão de Qualidade](https://github.com/NebulozLTDA/portao-qualidade), que compara a extração
-por regra com a da `main` em 288 casos dos 65 editais de ajuste e falha se ela piorou. Para rodar antes de enviar:
+Todo pull request roda os testes unitários, com um Postgres vazio, e passa pelo [Portão de Qualidade](https://github.com/NebulozLTDA/portao-qualidade),
+que compara a extração por regra com a da `main` em 288 casos dos 65 editais de ajuste e falha se ela piorou. Para rodar o
+portão antes de enviar:
 
 ```bash
 uvx --from git+https://github.com/NebulozLTDA/portao-qualidade portao rodar --base origin/main
