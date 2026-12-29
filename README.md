@@ -39,10 +39,13 @@ Regra (expressões regulares) nos 139 editais do teste:
 | Campo | Precisão | Cobertura |
 |---|---|---|
 | Valor total | 0,84 | 0,71 |
-| Prazo | 0,90 | 0,88 |
+| Prazo | 0,93 | 0,88 |
 | Processo | 0,84 | 0,77 |
 | Modo de disputa | 0,91 | 0,85 |
 | Registro de preços | 0,83 | 0,83 |
+
+O prazo foi medido de novo em 29/12/2026, depois que a regra passou a ignorar datas até abril de 2021, como as de leis
+citadas. A precisão era 0,90: três respostas erradas deixaram de ser dadas. Os outros campos são da primeira medição.
 
 Regra e LLM local (Qwen3.5 2B) nos mesmos 49 casos (valor, prazo e processo de 23 editais; IC 95%):
 
@@ -132,7 +135,8 @@ uv run python evals/acervo.py --parte teste
 RADAR_BANCO_TESTE=postgresql://... uv run pytest
 ```
 
-- 30% dos editais formam o conjunto `dev`, o único usado para ajustes. Os números deste arquivo são do conjunto `teste`, medidos uma vez.
+- 30% dos editais formam o conjunto `dev`, o único usado para ajustes. Os números deste arquivo são do conjunto `teste`,
+  medidos uma vez; a exceção é o prazo lido pela regra, medido de novo depois de uma correção.
 - O total do PNCP soma itens arredondados e difere um pouco do edital, então o valor aceita 0,5% de diferença.
 - Quando PNCP e PDF discordam (prazo adiado sem trocar o arquivo, por exemplo), o caso sai da conta.
 

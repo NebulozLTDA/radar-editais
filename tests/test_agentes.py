@@ -67,6 +67,14 @@ def test_data_de_inicio_nao_serve_como_prazo(texto, motivo):
         assert verificar(CAMPOS["prazo_propostas"], e, ev).startswith("09/12/2026")
 
 
+@pytest.mark.parametrize("valor", ["11/02/1993", "11/02/93"])
+def test_data_de_norma_antiga_nao_serve_como_prazo(valor):
+    t = f"limites máximos de ruídos fixados nas Resoluções CONAMA n° 1, de {valor}"
+    with pytest.raises(Reprovado, match="antiga demais"):
+        verificar(CAMPOS["prazo_propostas"], Extracao(trecho=1, citacao=t, valor=valor),
+                  [Achado(1, "e", 0, "Edital", 1, t, 1.0)])
+
+
 class Roteiro:
     """LLM de mentira que devolve respostas prontas e guarda o que recebeu."""
 

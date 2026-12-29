@@ -30,6 +30,21 @@ def test_datas(texto):
     assert f.padrao_data(d).search(texto)
 
 
+@pytest.mark.parametrize(("texto", "esperado"), [
+    ("11/02/1993", datetime(1993, 2, 11)), ("11/02/93", datetime(1993, 2, 11)),
+    ("8 de junho de 1978", datetime(1978, 6, 8)), ("1 º de dezembro de 2026", datetime(2026, 12, 1)),
+    ("22/12/68", datetime(2068, 12, 22)),
+])
+def test_padrao_data_acha_a_data_que_ler_data_leu(texto, esperado):
+    assert f.ler_data(texto) == esperado
+    assert f.padrao_data(esperado).search(texto)
+
+
+def test_padrao_data_nao_troca_de_seculo():
+    assert not f.padrao_data(datetime(1993, 2, 11)).search("11/02/2093")
+    assert not f.padrao_data(datetime(2026, 12, 22)).search("22/12/1926")
+
+
 def test_data_invalida_ou_ausente():
     assert f.ler_data("31/02/2026") is None
     assert f.ler_data("lei 14.133") is None

@@ -16,24 +16,24 @@
   "TODOS": {
    "n": 602,
    "certa": 470,
-   "errada": 71,
-   "omissa": 35,
-   "abstencao": 24,
-   "inventada": 2,
-   "precisao": 0.866,
+   "errada": 69,
+   "omissa": 37,
+   "abstencao": 25,
+   "inventada": 1,
+   "precisao": 0.87,
    "cobertura": 0.816,
-   "abstencao_correta": 0.923
+   "abstencao_correta": 0.962
   },
   "prazo_propostas": {
    "n": 122,
    "certa": 104,
-   "errada": 10,
-   "omissa": 4,
-   "abstencao": 3,
-   "inventada": 1,
-   "precisao": 0.904,
+   "errada": 8,
+   "omissa": 6,
+   "abstencao": 4,
+   "inventada": 0,
+   "precisao": 0.929,
    "cobertura": 0.881,
-   "abstencao_correta": 0.75
+   "abstencao_correta": 1.0
   },
   "modo_disputa": {
    "n": 139,

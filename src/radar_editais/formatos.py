@@ -48,10 +48,10 @@ def contem_valor(texto: str, v: float | Decimal) -> bool:
 
 
 def padrao_data(d: datetime) -> re.Pattern[str]:
-    ano = rf"(?:20)?{d.year % 100:02d}"
+    ano = rf"(?:{d.year // 100:02d})?{d.year % 100:02d}"
     mes = rf"0?{d.month}"
     return re.compile(
-        rf"(?<!\d)0?{d.day}(?:\s*[/.-]\s*{mes}\s*[/.-]\s*{ano}(?!\d)|[ºo°]?\s+de\s+{MESES[d.month - 1]}\s+de\s+{d.year})",
+        rf"(?<!\d)0?{d.day}(?:\s*[/.-]\s*{mes}\s*[/.-]\s*{ano}(?!\d)|\s*[ºo°]?\s+de\s+{MESES[d.month - 1]}\s+de\s+{d.year})",
         re.I,
     )
 
@@ -64,8 +64,8 @@ _HORA_DEPOIS = re.compile(_HORA, re.I)
 _HORA_ANTES = re.compile(_HORA + r"\s*(?:m(?:in)?\.?|h(?:oras)?)?\s*(?:/|-|,|do\s+dia|de|em)?\s*$", re.I)
 
 
-def datas(texto: str) -> list[datetime]:
-    """As datas completas do texto, na ordem, com a hora que as acompanha.
+def datas_com_fim(texto: str) -> list[tuple[datetime, int]]:
+    """As datas completas do texto, na ordem, com a hora que as acompanha e a posição em que cada data termina.
 
     Meia-noite representa "sem hora". Um prazo escrito como 00:00 fica igual a um sem hora.
     """
@@ -77,12 +77,19 @@ def datas(texto: str) -> list[datetime]:
         antes = texto[achadas[i - 1].end() if i else 0: m.start()][-30:]
         h = _HORA_DEPOIS.search(depois.split("\n")[0]) or _HORA_ANTES.search(antes) or _HORA_DEPOIS.search(depois)
         dia, mes, ano = (m[1], m[2], m[3]) if m[1] else (m[4], MESES.index(m[5].lower()) + 1, m[6])
-        ano = int(ano) + 2000 if int(ano) < 100 else int(ano)
+        ano = int(ano)
+        if ano < 100:
+            ano += 1900 if ano >= 69 else 2000  # o mesmo corte do %y de strptime
         try:
-            saida.append(datetime(ano, int(mes), int(dia), int(h[1]) if h else 0, int(h[2] or 0) if h else 0))
+            d = datetime(ano, int(mes), int(dia), int(h[1]) if h else 0, int(h[2] or 0) if h else 0)
         except ValueError:
             continue
+        saida.append((d, m.end()))
     return saida
+
+
+def datas(texto: str) -> list[datetime]:
+    return [d for d, _ in datas_com_fim(texto)]
 
 
 def ler_data(texto: str) -> datetime | None:
