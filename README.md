@@ -140,6 +140,24 @@ RADAR_BANCO_TESTE=postgresql://... uv run pytest
 - O total do PNCP soma itens arredondados e difere um pouco do edital, então o valor aceita 0,5% de diferença.
 - Quando PNCP e PDF discordam (prazo adiado sem trocar o arquivo, por exemplo), o caso sai da conta.
 
+### Proteção contra piora
+
+Todo pull request passa pelo [Portão de Qualidade](https://github.com/NebulozLTDA/portao-qualidade), que compara a extração
+por regra com a da `main` em 288 casos dos 65 editais de ajuste e falha se ela piorou. Para rodar antes de enviar:
+
+```bash
+uvx --from git+https://github.com/NebulozLTDA/portao-qualidade portao rodar --base origin/main
+```
+
+- Enxerga quedas de 2,4 pontos ou mais; as menores costumam passar. Defeito que afeta um ou dois editais precisa de teste
+  unitário: ler a data de uma lei como prazo, já corrigido, muda 1 dos 288 casos e não seria barrado.
+- Só vigia a regra. Busca, LLM, leitura de PDF e corte em trechos continuam pedindo os comandos acima, rodados à mão.
+- `evals/portao/editais.jsonl` tem trechos de editais publicados no PNCP: o começo de cada um e o texto em volta de datas,
+  valores, números de processo e modo de disputa. CPF, RG, matrícula, e-mail e telefone foram mascarados. Nomes de
+  servidores ficam como no documento oficial.
+- O texto cortado dá o mesmo resultado do inteiro em 30 de 33 mudanças simuladas. As três que divergem leem os editais em
+  outra quantidade ou ordem. Para esse tipo de mudança, use `evals/extracao.py`.
+
 ## Limites conhecidos
 
 - `exclusivo_me_epp` não tem precisão medida, porque o PNCP marca "Sem benefício" em itens que o edital reserva a
