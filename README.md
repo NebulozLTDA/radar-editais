@@ -1,5 +1,7 @@
 # Radar de Editais
 
+[English](README.en.md)
+
 Lê editais de pregão eletrônico publicados no [PNCP](https://pncp.gov.br), extrai os dados que decidem uma
 participação (valor, prazo, processo, modo de disputa, registro de preços, exclusividade para ME/EPP) e recomenda
 participar ou não. Cada resposta traz a citação e a página de onde saiu. Sem prova no texto, não há resposta.
