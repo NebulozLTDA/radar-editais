@@ -187,3 +187,8 @@ uvx --from git+https://github.com/NebulozLTDA/portao-qualidade portao rodar --ba
 - A full analysis takes close to 2 minutes on 4 cores with no GPU.
 - The Claude path (`--llm claude`) has a unit test, but has never run against the real API.
 - The tenders come from ten days of one month. Other periods may have a different mix of agencies and document templates.
+
+## License
+
+The code is under the [MIT](LICENSE) license. It does not cover the tender texts in `evals/portao/editais.jsonl`, which are
+public documents from PNCP. The models are downloaded separately and have their own licenses.

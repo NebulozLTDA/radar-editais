@@ -171,3 +171,8 @@ uvx --from git+https://github.com/NebulozLTDA/portao-qualidade portao rodar --ba
 - Uma análise completa leva perto de 2 minutos em 4 núcleos sem GPU.
 - O caminho do Claude (`--llm claude`) tem teste unitário, mas nunca rodou contra a API real.
 - Os editais são de dez dias de um mês. Outros períodos podem ter outra mistura de órgãos e modelos de documento.
+
+## Licença
+
+O código está sob a licença [MIT](LICENSE). Ela não cobre os textos dos editais em `evals/portao/editais.jsonl`, que são
+documentos públicos do PNCP. Os modelos são baixados à parte e têm licenças próprias.

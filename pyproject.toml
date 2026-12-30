@@ -3,9 +3,8 @@ name = "radar-editais"
 version = "0.1.0"
 description = "RAG com avaliação sobre pregões públicos do PNCP"
 readme = "README.md"
-authors = [
-    { name = "Claude", email = "noreply@anthropic.com" }
-]
+license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.13"
 dependencies = [
     "anthropic>=2.25.0",
