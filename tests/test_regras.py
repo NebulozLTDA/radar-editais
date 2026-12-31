@@ -53,3 +53,28 @@ def test_prazo_com_ponto_no_ano():
     capa = "ABERTURA DA SESSÃO: 18 DE DEZEMBRO DE 2.026, ÀS 09H. DOTAÇÃO ORÇAMENTÁRIA •Unidade: 02.05.00"
     r = extrair([capa], "prazo_propostas")
     assert (r.valor, r.citacao) == ("18/12/2026 09:00", "ABERTURA DA SESSÃO: 18 DE DEZEMBRO DE 2.026")
+
+
+@pytest.mark.parametrize("limite", [
+    "itens cujo valor total seja de até R$ 80.000,00",
+    "valor total inferior a R$ 80.000,00",
+    "quando o valor estimado supera R$ 80.000,00",
+    "contratos de valor global superior a R$ 200.000,00",
+    "se o valor total ultrapassar R$ 80.000,00",
+    "valor estimado não excedente a R$ 80.000,00",
+    "valor máximo mensal de R$ 17.100,00",
+    "valor máximo unitário: R$ 12,50",
+    "valor máximo individual de R$ 17.100,00",
+    "valor máximo aceitável para cada item: R$ 12,50"])
+def test_limite_ou_parcela_nao_e_valor_total(limite):
+    assert extrair([limite], "valor_total") is None
+    r = extrair([limite, CAPA], "valor_total")
+    assert (r.valor, r.indice) == ("437.794,36", 1)
+    # o certo pode vir depois do errado, no mesmo trecho
+    r = extrair([f"{limite}. Valor total da contratação: R$ 437.794,36"], "valor_total")
+    assert (r.valor, r.citacao) == ("437.794,36", "Valor total da contratação: R$ 437.794,36")
+
+
+def test_palavra_de_limite_longe_do_valor_nao_atrapalha():
+    r = extrair(["Propostas até 18/12/2026. Valor total estimado: R$ 437.794,36, em até 12 parcelas"], "valor_total")
+    assert r.valor == "437.794,36"

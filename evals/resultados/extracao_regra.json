@@ -5,34 +5,34 @@
   "valor_total": {
    "n": 115,
    "certa": 66,
-   "errada": 12,
-   "omissa": 15,
+   "errada": 9,
+   "omissa": 18,
    "abstencao": 21,
    "inventada": 1,
-   "precisao": 0.835,
+   "precisao": 0.868,
    "cobertura": 0.71,
    "abstencao_correta": 0.955
   },
   "TODOS": {
    "n": 602,
-   "certa": 470,
-   "errada": 69,
-   "omissa": 37,
-   "abstencao": 25,
+   "certa": 471,
+   "errada": 66,
+   "omissa": 40,
+   "abstencao": 24,
    "inventada": 1,
-   "precisao": 0.87,
+   "precisao": 0.875,
    "cobertura": 0.816,
-   "abstencao_correta": 0.962
+   "abstencao_correta": 0.96
   },
   "prazo_propostas": {
    "n": 122,
-   "certa": 104,
+   "certa": 105,
    "errada": 8,
    "omissa": 6,
-   "abstencao": 4,
+   "abstencao": 3,
    "inventada": 0,
    "precisao": 0.929,
-   "cobertura": 0.881,
+   "cobertura": 0.882,
    "abstencao_correta": 1.0
   },
   "modo_disputa": {

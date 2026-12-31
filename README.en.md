@@ -50,15 +50,20 @@ Rule (regular expressions) on the 139 test tenders:
 
 | Field | Precision | Recall |
 |---|---|---|
-| Total value | 0.84 | 0.71 |
+| Total value | 0.87 | 0.71 |
 | Deadline | 0.93 | 0.88 |
 | Process number | 0.84 | 0.77 |
 | Bidding mode | 0.91 | 0.85 |
 | Price registration | 0.83 | 0.83 |
 
-The deadline was measured again on December 29, 2026, after the rule started ignoring dates up to April 2021, such as those of
-the laws a tender cites. Precision used to be 0.90: three wrong answers are no longer given. The other fields are from the
-first measurement.
+Two fixes came after the first measurement, and the test set was measured once for each:
+
+- **Deadline (December 29, 2026):** the rule started ignoring dates up to April 2021, such as those of the laws a tender
+  cites. Precision used to be 0.90: three wrong answers are no longer given.
+- **Total value (December 31, 2026):** the rule now skips legal thresholds ("items of up to R$ 80,000.00") and instalments
+  ("maximum monthly value"). Precision used to be 0.84: errors fell from 13 to 10 across 115 tenders, with no extra correct
+  answers. These are few cases, and the difference may be chance. On the tuning tenders the gain looked larger, with 3 more
+  correct answers.
 
 Rule and local LLM (Qwen3.5 2B) on the same 49 cases (value, deadline and process number of 23 tenders; 95% CI):
 
