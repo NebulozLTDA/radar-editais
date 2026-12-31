@@ -18,13 +18,8 @@ def ler(caminho: str) -> dict:
 
 
 def comparar(a: dict, b: dict) -> dict[str, Counter]:
-    r: dict[str, Counter] = {
-        "concordam": Counter(),
-        "discordam": Counter(),
-        "só a primeira": Counter(),
-        "só a segunda": Counter(),
-        "nenhuma": Counter(),
-    }
+    r: dict[str, Counter] = {"concordam": Counter(), "discordam": Counter(), "só a primeira": Counter(),
+                             "só a segunda": Counter(), "nenhuma": Counter()}
     for chave in a.keys() & b.keys():
         x, y = a[chave], b[chave]
         if x["valor"] and y["valor"]:

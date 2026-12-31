@@ -42,7 +42,6 @@ def main() -> None:
     ps, saida = perguntas(a.parte), {}
     print(f"{len(ps)} perguntas")
     for nome, sinais in SINAIS.items():
-
         def posicao(x: tuple[str, str], sinais=sinais) -> int | None:
             ids = [e.id for e in buscar_editais(x[0], 10, sinais)]
             return ids.index(x[1]) + 1 if x[1] in ids else None

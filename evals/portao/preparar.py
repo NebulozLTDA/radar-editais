@@ -23,21 +23,15 @@ SAIDA = Path(__file__).parent / "editais.jsonl"
 VOLTA = 250  # caracteres de cada lado. As regras olham no máximo 150
 FORMA = re.compile(
     r"R\$|\d{1,2}\s*[/.-]\s*\d{1,2}\s*[/.-]\s*\d{2,4}|modo\s+de\s+disputa|processo\D{0,60}\d"
-    rf"|\d\s*[ºo°]?\s+de\s+(?:{'|'.join(formatos.MESES)})",
-    re.I,
-)
-PESSOAIS = [
-    re.compile(p, re.I)
-    for p in (
-        r"\d{3}\.\d{3}\.\d{3}\s*-\s*\d{2}(?!\d)",
-        r"(?<=cpf)[^\n\d]{0,20}\d[\d.\- ]{9,14}",
-        r"(?:\brg\b|identidade|matr[íi]cula)[^\n\d]{0,20}\d[\d.\-/xX]{2,14}",
-        r"[\w.+-]+\s?@\s?[\w.-]+",
-        r"\(\s*0?\d{2}\s*\)\s*\d?[\s.]?\d{4}[\s.-]*\d{4}(?!\d)",
-        r"(?<![\d.,/-])9?\d{4}-(?!20\d\d\b)\d{4}(?![\d/-])",
-        r"(?:fone|tel\.?|telefones?|celular|whats\s?app|contato)\b[^\n\d]{0,15}\d[\d\s().\-/]{7,18}",
-    )
-]
+    rf"|\d\s*[ºo°]?\s+de\s+(?:{'|'.join(formatos.MESES)})", re.I)
+PESSOAIS = [re.compile(p, re.I) for p in (
+    r"\d{3}\.\d{3}\.\d{3}\s*-\s*\d{2}(?!\d)",
+    r"(?<=cpf)[^\n\d]{0,20}\d[\d.\- ]{9,14}",
+    r"(?:\brg\b|identidade|matr[íi]cula)[^\n\d]{0,20}\d[\d.\-/xX]{2,14}",
+    r"[\w.+-]+\s?@\s?[\w.-]+",
+    r"\(\s*0?\d{2}\s*\)\s*\d?[\s.]?\d{4}[\s.-]*\d{4}(?!\d)",
+    r"(?<![\d.,/-])9?\d{4}-(?!20\d\d\b)\d{4}(?![\d/-])",
+    r"(?:fone|tel\.?|telefones?|celular|whats\s?app|contato)\b[^\n\d]{0,15}\d[\d\s().\-/]{7,18}")]
 
 
 def mascarar(texto: str) -> str:
@@ -78,8 +72,7 @@ def esperado(edital: str) -> dict[str, str | float | None]:
         "prazo_propostas": f"{datetime.fromisoformat(meta['dataEncerramentoProposta']):%d/%m/%Y}",
         "processo": (meta["processo"] or "").strip(),
         "modo_disputa": extracao.MODOS.get(meta["modoDisputaNome"], meta["modoDisputaNome"]),
-        "registro_de_precos": "sim" if meta["srp"] else "não",
-    }
+        "registro_de_precos": "sim" if meta["srp"] else "não"}
     g = extracao.gabarito(edital)
     return {c: respostas[c] if g[c][1] else None for c in extracao.MEDIDOS if c in g}
 

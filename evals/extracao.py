@@ -82,8 +82,7 @@ def resumo(casos: list[str]) -> dict:
     informa = c["certa"] + c["errada"] + c["omissa"]
     fora = c["abstencao"] + c["inventada"]
     return {
-        "n": len(casos),
-        **{k: c[k] for k in ("certa", "errada", "omissa", "abstencao", "inventada")},
+        "n": len(casos), **{k: c[k] for k in ("certa", "errada", "omissa", "abstencao", "inventada")},
         "precisao": round(c["certa"] / respondidas, 3) if respondidas else None,
         "cobertura": round(c["certa"] / informa, 3) if informa else None,
         "abstencao_correta": round(c["abstencao"] / fora, 3) if fora else None,
@@ -122,22 +121,11 @@ def main() -> None:
                 continue
             t = time.time()
             fato, usos = (extrair_por_regra(e, nome), []) if modelo is None else extrair_por_llm(modelo, e, nome)
-            linhas.append(
-                {
-                    "edital": e,
-                    "campo": nome,
-                    "caso": classificar(fato, *g[nome]),
-                    "valor": fato.valor,
-                    "situacao": fato.situacao,
-                    "motivo": fato.motivo,
-                    "pagina": fato.pagina,
-                    "citacao": fato.citacao,
-                    "tentativas": fato.tentativas,
-                    "s": round(time.time() - t, 1),
-                    "entrada": sum(u.entrada for u in usos),
-                    "saida": sum(u.saida for u in usos),
-                }
-            )
+            linhas.append({
+                "edital": e, "campo": nome, "caso": classificar(fato, *g[nome]), "valor": fato.valor,
+                "situacao": fato.situacao, "motivo": fato.motivo, "pagina": fato.pagina,
+                "citacao": fato.citacao, "tentativas": fato.tentativas, "s": round(time.time() - t, 1),
+                "entrada": sum(u.entrada for u in usos), "saida": sum(u.saida for u in usos)})
             if a.detalhes:
                 with a.detalhes.open("a") as f:
                     f.write(json.dumps(linhas[-1], ensure_ascii=False) + "\n")
@@ -147,10 +135,8 @@ def main() -> None:
         por[x["campo"]].append(x["caso"])
         por["TODOS"].append(x["caso"])
     r = {k: resumo(v) for k, v in por.items()}
-    print(
-        f"{a.modelo} | {a.parte} | {len({x['edital'] for x in linhas})} editais | "
-        f"mediana {sorted(x['s'] for x in linhas)[len(linhas) // 2]} s por campo"
-    )
+    print(f"{a.modelo} | {a.parte} | {len({x['edital'] for x in linhas})} editais | "
+          f"mediana {sorted(x['s'] for x in linhas)[len(linhas) // 2]} s por campo")
     for k in (*a.campos, "TODOS"):
         if k in r:
             print(f"  {k:20s} {r[k]}")
