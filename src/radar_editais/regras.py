@@ -24,6 +24,9 @@ class Resposta:
 
 
 _VALOR = re.compile(r"valor\s+(?:total|global|m[áa]ximo|estimado)[^$]{0,120}?R\$\s*([\d.]+,\d{2})", re.I)
+# "Itens de valor total até R$ 80.000,00" é limite de lei, e "valor máximo mensal" é parcela: nenhum é o total
+_LIMITE_OU_PARCELA = re.compile(
+    r"\bat[ée]\b|inferior|supera|superior|ultrapass|exced|mensal|individual|unit[áa]rio|cada\s+item", re.I)
 _ROTULO_DATA = re.compile(r"sess[ãa]o|abertura|limite|t[ée]rmino|fim|encerramento", re.I)
 _PROCESSO = re.compile(
     r"processo(?:\s+(?:administrativo|licitat[óo]rio|de\s+compras?))*\s*(?:n\s?[ºo°.]*)?\s*:?\s*(\d[\d./-]{3,})", re.I)
@@ -43,6 +46,10 @@ def pode_ser_prazo(d: datetime) -> bool:
     return d.date() > LEI_DO_PNCP
 
 
+def _valor(t: str) -> tuple[str, str] | None:
+    return next(((m[1], m[0]) for m in _VALOR.finditer(t) if not _LIMITE_OU_PARCELA.search(m[0])), None)
+
+
 def _data(t: str) -> tuple[str, str] | None:
     for m in _ROTULO_DATA.finditer(t):
         janela = t[m.end(): m.end() + 150]
@@ -55,7 +62,7 @@ def _data(t: str) -> tuple[str, str] | None:
 def extrair(textos: list[str], campo: str) -> Resposta | None:
     """`textos` são os trechos do edital em ordem de leitura."""
     if campo == "valor_total":
-        return _primeiro(textos, lambda t: (m[1], m[0]) if (m := _VALOR.search(t)) else None)
+        return _primeiro(textos, _valor)
     if campo == "prazo_propostas":
         return _primeiro(textos, _data)
     if campo == "processo":
