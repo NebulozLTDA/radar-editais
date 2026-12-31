@@ -94,6 +94,25 @@ another tender with the same product counts as an error.
 | Passages | 0.56 | 0.71 | 0.78 |
 | Subject + passages (default) | 0.48 | 0.73 | 0.83 |
 
+### Predicting the winning price (tested and dropped)
+
+The Radar says whether a tender is worth bidding on, but not at what price. I tested predicting the winner's discount over the
+estimated price, using only what PNCP publishes before the auction. The bar was set before collecting the data: an error at least
+10% lower than the best simple guess.
+
+| 1,967 items from 601 auctions, September 2026 | Mean error in the discount |
+|---|---|
+| Guess: median of the state | 20.9 points |
+| Model (LightGBM, with the item's text) | 20.2 points |
+
+The model's error is 3.6% lower (95% CI: 1.1% to 5.9%). **It failed, so it is not in the product.** The range that should contain
+the real price 80% of the time contained it 67% of the time.
+
+- **More data doesn't help.** On the tuning auctions, the gain was 3.8% with a quarter of the training set and 4.7% with all of it.
+- **The discount belongs to the auction more than to the item.** Knowing the discount of the other items in the same auction
+  would cut the error by 33%. It is probably that day's competition, which nobody knows before bidding.
+- For reference, the winner was 20% below the estimate, at the median. The middle half went from 2% to 43%.
+
 ## How it works
 
 ```
@@ -154,6 +173,9 @@ uv run python evals/busca.py --parte teste --metodos bm25 hibrida bm25+capa:tipo
 uv run python evals/extracao.py --modelo regra --parte teste
 uv run python evals/extracao.py --modelo local --parte teste --editais 24 --campos valor_total prazo_propostas processo
 uv run python evals/acervo.py --parte teste
+uv run python evals/preco/coletar.py teste 20260901 20260930 600   # the other periods are at the top of the file
+uv run python evals/preco/embutir.py treino ajuste teste
+uv run --with lightgbm --with scikit-learn python evals/preco/medir.py teste
 RADAR_BANCO_TESTE=postgresql://... uv run pytest
 ```
 
@@ -187,6 +209,8 @@ uvx --from git+https://github.com/NebulozLTDA/portao-qualidade portao rodar --ba
   benefit) on items that the tender reserves for ME/EPP. That is why the field only creates a pending item, never a veto.
 - The final recommendation was not evaluated: there is no ground truth for "the company should bid". Only extraction and search
   have it.
+- The price measurement only has auctions with a published result, decided by lowest price and with a public estimate. A new
+  collection brings other auctions, because PNCP changes.
 - The comparison with the LLM uses 49 cases. Claiming small differences would take more tenders.
 - There is no OCR: 2 of the 208 records are images only and are left out. Another 2 have a PDF the library can't open.
 - A full analysis takes close to 2 minutes on 4 cores with no GPU.
