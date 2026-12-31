@@ -40,14 +40,19 @@ Regra (expressões regulares) nos 139 editais do teste:
 
 | Campo | Precisão | Cobertura |
 |---|---|---|
-| Valor total | 0,84 | 0,71 |
+| Valor total | 0,87 | 0,71 |
 | Prazo | 0,93 | 0,88 |
 | Processo | 0,84 | 0,77 |
 | Modo de disputa | 0,91 | 0,85 |
 | Registro de preços | 0,83 | 0,83 |
 
-O prazo foi medido de novo em 29/12/2026, depois que a regra passou a ignorar datas até abril de 2021, como as de leis
-citadas. A precisão era 0,90: três respostas erradas deixaram de ser dadas. Os outros campos são da primeira medição.
+Duas correções vieram depois da primeira medição, e o teste foi medido uma vez para cada uma:
+
+- **Prazo (29/12/2026):** a regra passou a ignorar datas até abril de 2021, como as de leis citadas. A precisão era 0,90:
+  três respostas erradas deixaram de ser dadas.
+- **Valor total (31/12/2026):** passou a pular limites de lei ("itens de até R$ 80.000,00") e parcelas ("valor máximo
+  mensal"). A precisão era 0,84: os erros caíram de 13 para 10 em 115 editais, sem nenhum acerto a mais. São poucos casos,
+  e a diferença pode ser acaso. Nos editais de ajuste o ganho parecia maior, com 3 acertos a mais.
 
 Regra e LLM local (Qwen3.5 2B) nos mesmos 49 casos (valor, prazo e processo de 23 editais; IC 95%):
 
