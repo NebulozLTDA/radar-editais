@@ -1,6 +1,8 @@
 """Coleta itens de pregões eletrônicos com preço estimado e preço vencedor, na API pública do PNCP.
 
-    uv run python evals/preco/coletar.py treino 20260401 20260731 1200
+    uv run python evals/preco/coletar.py treino_04 20260401 20260430 310   # idem para maio, junho e julho
+    uv run python evals/preco/coletar.py ajuste 20260801 20260831 350
+    uv run python evals/preco/coletar.py teste 20260901 20260930 600
 
 Sorteia páginas da consulta com semente fixa e, de cada pregão com resultado, até 5 itens. Retoma de onde parou.
 Não guarda nome nem documento do fornecedor.

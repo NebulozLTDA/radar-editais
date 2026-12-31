@@ -1,7 +1,7 @@
 """Dá para prever o desconto do preço vencedor? Compara um modelo com chutes simples, em pregões mais novos que os do treino.
 
-    python evals/preco/medir.py ajuste     # escolhe o chute e o modelo; pode repetir
-    python evals/preco/medir.py teste      # uma vez só, com a escolha já gravada em escolha.json
+    uv run --with lightgbm --with scikit-learn python evals/preco/medir.py ajuste   # escolhe o chute e o modelo
+    uv run --with lightgbm --with scikit-learn python evals/preco/medir.py teste    # usa a escolha gravada em escolha.json
 
 Critério, fixado antes da coleta: errar pelo menos 10% menos que o melhor chute, com IC 95% que não cruza zero.
 """
@@ -17,6 +17,7 @@ from sklearn.decomposition import TruncatedSVD
 from sklearn.feature_extraction.text import TfidfVectorizer
 
 ESCOLHA = Path(__file__).with_name("escolha.json")
+RESULTADOS = Path(__file__).parents[1] / "resultados"
 CATEGORIAS = ("uf", "esfera", "modo", "materialOuServico", "tipoBeneficio", "itemCategoriaId")
 VIZINHOS = 15
 
@@ -112,6 +113,28 @@ CHUTES = {
 MODELOS = ("tabela", "tabela+texto", "tabela+vizinhos", "tabela+texto+vizinhos")
 
 
+def curva(treino, vt, alvo, va, usar, verdade, erro_chute) -> dict:
+    """Ganho sobre o chute treinando com parte dos pregões. Se não sobe, mais dados não resolvem."""
+    pregoes, ganhos = sorted({i["id"] for i in treino}), {}
+    for fatia in (0.25, 0.5, 1):
+        dentro = set(np.random.default_rng(0).choice(pregoes, int(fatia * len(pregoes)), replace=False))
+        q = np.array([i["id"] in dentro for i in treino])
+        xt, xa = variaveis(treino, vt, alvo, va, usar)
+        previsto = prever(xt[q], np.array([i["desconto"] for i in treino])[q], xa)
+        ganhos[str(fatia)] = 1 - np.abs(verdade - previsto).sum() / erro_chute.sum()
+    return ganhos
+
+
+def outros_itens(alvo, verdade, erro_chute) -> dict:
+    """Ganho de quem já soubesse o desconto dos outros itens do pregão. Antes do lance ninguém sabe: é só diagnóstico."""
+    por = {}
+    for n, i in enumerate(alvo):
+        por.setdefault(i["id"], []).append(n)
+    grupos = [g for g in por.values() if len(g) >= 3]
+    erro = sum(abs(verdade[n] - np.median([verdade[k] for k in g if k != n])) for g in grupos for n in g)
+    return {"itens": sum(map(len, grupos)), "ganho": 1 - erro / sum(erro_chute[g].sum() for g in grupos)}
+
+
 def ler(*partes):
     lista = [i for p in partes for i in itens(p)]
     return lista, np.vstack([np.load(SAIDA / f"{p}.npy") for p in partes])
@@ -140,14 +163,22 @@ def main() -> None:
     baixo, alto = prever(xt, y, xa, "quantile", 0.1), prever(xt, y, xa, "quantile", 0.9)
     b0, b1 = np.quantile(y, [0.1, 0.9])
     resultado = {
-        "parte": parte, **escolha, "itens": len(alvo), "pregoes": len({i["id"] for i in alvo}),
+        "parte": parte, **escolha, "itens": len(alvo), "quartis": np.quantile(verdade, [0.25, 0.5, 0.75]).tolist(),
+        "pregoes": len({i["id"] for i in alvo}),
         "erro_chute": ea.mean(), "erro_modelo": eb.mean(), **c,
         "faixa80_modelo": {"cobre": ((verdade >= baixo) & (verdade <= alto)).mean(), "largura": (alto - baixo).mean()},
         "faixa80_chute": {"cobre": ((verdade >= b0) & (verdade <= b1)).mean(), "largura": b1 - b0},
         "aprovado": bool(c["ganho"] >= 0.1 and c["ic95"][0] > 0),
     }  # fmt: skip
-    print(json.dumps(resultado, ensure_ascii=False, indent=1, default=float))
-    (SAIDA / f"resultado_{parte}.json").write_text(json.dumps(resultado, ensure_ascii=False, indent=1, default=float) + "\n")
+    if parte == "ajuste":
+        resultado |= {
+            "erros": ec | em,
+            "ganho_por_fatia_do_treino": curva(treino, vt, alvo, va, escolha["modelo"], verdade, ea),
+            "sabendo_os_outros_itens": outros_itens(alvo, verdade, ea),
+        }
+    texto = json.dumps(resultado, ensure_ascii=False, indent=1, default=float)
+    print(texto)
+    (RESULTADOS / f"preco_{parte}.json").write_text(texto + "\n")
 
 
 if __name__ == "__main__":

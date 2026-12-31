@@ -82,6 +82,24 @@ com o mesmo produto conta como erro.
 | Trechos | 0,56 | 0,71 | 0,78 |
 | Objeto + trechos (padrão) | 0,48 | 0,73 | 0,83 |
 
+### Prever o preço vencedor (testado e descartado)
+
+O Radar diz se vale participar, mas não a que preço. Testei prever o desconto do vencedor sobre o preço estimado, só com o que o
+PNCP publica antes da disputa. O critério foi fixado antes da coleta: errar pelo menos 10% menos que o melhor chute simples.
+
+| 1.967 itens de 601 pregões de setembro de 2026 | Erro médio no desconto |
+|---|---|
+| Chute: mediana do estado | 20,9 pontos |
+| Modelo (LightGBM, com o texto do item) | 20,2 pontos |
+
+O modelo erra 3,6% menos (IC 95%: 1,1% a 5,9%). **Reprovado, e por isso não entrou no produto.** A faixa que deveria conter o
+preço real em 80% dos casos conteve em 67%.
+
+- **Mais dados não resolvem.** Nos pregões de ajuste, o ganho foi de 3,8% com um quarto do treino e de 4,7% com ele inteiro.
+- **O desconto é mais do pregão que do item.** Quem soubesse o desconto dos outros itens do mesmo pregão erraria 33% menos.
+  Deve ser a concorrência do dia, que ninguém conhece antes do lance.
+- Como referência, o vencedor ficou 20% abaixo do estimado, na mediana. A metade central foi de 2% a 43%.
+
 ## Como funciona
 
 ```
@@ -139,6 +157,9 @@ uv run python evals/busca.py --parte teste --metodos bm25 hibrida bm25+capa:tipo
 uv run python evals/extracao.py --modelo regra --parte teste
 uv run python evals/extracao.py --modelo local --parte teste --editais 24 --campos valor_total prazo_propostas processo
 uv run python evals/acervo.py --parte teste
+uv run python evals/preco/coletar.py teste 20260901 20260930 600   # os outros períodos estão no começo do arquivo
+uv run python evals/preco/embutir.py treino ajuste teste
+uv run --with lightgbm --with scikit-learn python evals/preco/medir.py teste
 RADAR_BANCO_TESTE=postgresql://... uv run pytest
 ```
 
@@ -171,6 +192,8 @@ uvx --from git+https://github.com/NebulozLTDA/portao-qualidade portao rodar --ba
 - `exclusivo_me_epp` não tem precisão medida, porque o PNCP marca "Sem benefício" em itens que o edital reserva a
   ME/EPP. Por isso o campo só gera pendência, nunca veto.
 - A recomendação final não foi avaliada: não há gabarito de "a empresa deveria participar". Só a extração e a busca têm.
+- A medição do preço só tem pregões com resultado publicado, disputados por menor preço e com orçamento aberto. Uma coleta nova
+  traz outros pregões, porque o PNCP muda.
 - A comparação com o LLM usa 49 casos. Para afirmar diferenças pequenas é preciso rodar mais editais.
 - Falta OCR: 2 dos 208 registros são só imagem e ficam de fora. Outros 2 têm PDF que a biblioteca não abre.
 - Uma análise completa leva perto de 2 minutos em 4 núcleos sem GPU.

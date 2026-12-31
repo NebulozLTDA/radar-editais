@@ -21,14 +21,16 @@ from radar_editais import config, formatos, paginas
 SAIDA = Path(os.getenv("RADAR_GABARITO", Path(__file__).parent / "busca.jsonl"))
 
 PERGUNTAS = {
-    "valor": ("Qual é o valor total estimado da contratação?",
-              "Quanto o órgão pretende gastar no máximo com essa compra?"),
-    "prazo": ("Qual a data e o horário limite para recebimento das propostas e abertura da sessão pública?",
-              "Até quando eu posso mandar minha proposta?"),
-    "processo": ("Qual é o número do processo administrativo?",
-                 "Que número eu uso para acompanhar o processo dentro do órgão?"),
-    "item": ("Qual é o valor unitário estimado do item {d}?",
-             "Quanto pagam por cada {d}?"),
+    "valor": ("Qual é o valor total estimado da contratação?", "Quanto o órgão pretende gastar no máximo com essa compra?"),
+    "prazo": (
+        "Qual a data e o horário limite para recebimento das propostas e abertura da sessão pública?",
+        "Até quando eu posso mandar minha proposta?",
+    ),
+    "processo": (
+        "Qual é o número do processo administrativo?",
+        "Que número eu uso para acompanhar o processo dentro do órgão?",
+    ),
+    "item": ("Qual é o valor unitário estimado do item {d}?", "Quanto pagam por cada {d}?"),
 }
 
 
@@ -74,11 +76,17 @@ def main() -> None:
             if not relevantes:
                 continue
             for estilo, modelo in zip(("formal", "coloquial"), PERGUNTAS[campo], strict=True):
-                linhas.append({
-                    "edital": arq.stem, "parte": parte(arq.stem), "campo": campo, "estilo": estilo,
-                    "pergunta": modelo.format(d=descricao), "relevantes": relevantes,
-                    "total_trechos": len(trechos),
-                })
+                linhas.append(
+                    {
+                        "edital": arq.stem,
+                        "parte": parte(arq.stem),
+                        "campo": campo,
+                        "estilo": estilo,
+                        "pergunta": modelo.format(d=descricao),
+                        "relevantes": relevantes,
+                        "total_trechos": len(trechos),
+                    }
+                )
                 contagem[(parte(arq.stem), campo)] = contagem.get((parte(arq.stem), campo), 0) + 1
     SAIDA.write_text("".join(json.dumps(x, ensure_ascii=False) + "\n" for x in linhas))
     print(len(linhas), "perguntas", {f"{a}/{b}": n for (a, b), n in sorted(contagem.items())})

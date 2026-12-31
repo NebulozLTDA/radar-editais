@@ -26,8 +26,7 @@ AQUI = Path(__file__).parent
 
 def com_vetor() -> set[str]:
     with banco.pool().connection() as c:
-        return {r[0] for r in c.execute(
-            "select edital_id from trechos group by 1 having bool_and(vetor is not null)")}
+        return {r[0] for r in c.execute("select edital_id from trechos group by 1 having bool_and(vetor is not null)")}
 
 
 def todos() -> set[str]:
@@ -36,8 +35,7 @@ def todos() -> set[str]:
 
 
 # O extrator sabe o tipo de cada campo, então a busca pode exigir a forma da resposta.
-EXIGE = {"valor": formatos.TEM_VALOR, "item": formatos.TEM_VALOR, "prazo": formatos.TEM_DATA,
-         "processo": formatos.TEM_CODIGO}
+EXIGE = {"valor": formatos.TEM_VALOR, "item": formatos.TEM_VALOR, "prazo": formatos.TEM_DATA, "processo": formatos.TEM_CODIGO}
 
 
 def posicao(p: dict, metodo: str, k: int) -> tuple[int | None, float]:
@@ -68,8 +66,9 @@ def ic(valores: list[float], grupos: list[str], n: int = 2000) -> tuple[float, f
 def main() -> None:
     p = argparse.ArgumentParser()
     p.add_argument("--parte", choices=("dev", "teste"), default="dev")
-    p.add_argument("--metodos", nargs="+", default=["bm25", "densa", "hibrida"],
-                   choices=[*METODOS, *(f"{m}:tipo" for m in METODOS)])
+    p.add_argument(
+        "--metodos", nargs="+", default=["bm25", "densa", "hibrida"], choices=[*METODOS, *(f"{m}:tipo" for m in METODOS)]
+    )
     p.add_argument("--amostra", type=int, help="sorteia N perguntas (o reranker é lento em CPU)")
     p.add_argument("--k", type=int, default=10)
     p.add_argument("--salvar", type=Path)
@@ -82,8 +81,10 @@ def main() -> None:
     if a.amostra and a.amostra < len(perguntas):
         perguntas = random.Random(0).sample(perguntas, a.amostra)
     grupos = [x["edital"] for x in perguntas]
-    print(f"{len(perguntas)} perguntas, {len(set(grupos))} editais, "
-          f"mediana de {int(np.median([x['total_trechos'] for x in perguntas]))} trechos por edital")
+    print(
+        f"{len(perguntas)} perguntas, {len(set(grupos))} editais, "
+        f"mediana de {int(np.median([x['total_trechos'] for x in perguntas]))} trechos por edital"
+    )
 
     saida = {}
     for m in a.metodos:
@@ -100,13 +101,19 @@ def main() -> None:
                 linha[f"acerto@5/{v}"] = float(np.mean(s))
         saida[m] = linha
         lo, hi = linha["ic95_acerto@5"]
-        print(f"{m:18s} @1 {linha['acerto@1']:.2f}  @3 {linha['acerto@3']:.2f}  @5 {linha['acerto@5']:.2f} "
-              f"[{lo:.2f}-{hi:.2f}]  @10 {linha['acerto@10']:.2f}  mrr {linha['mrr@10']:.2f}  {linha['ms_mediana']:.0f} ms")
+        print(
+            f"{m:18s} @1 {linha['acerto@1']:.2f}  @3 {linha['acerto@3']:.2f}  @5 {linha['acerto@5']:.2f} "
+            f"[{lo:.2f}-{hi:.2f}]  @10 {linha['acerto@10']:.2f}  mrr {linha['mrr@10']:.2f}  {linha['ms_mediana']:.0f} ms"
+        )
         print("   @5 por grupo:", {k.split("/")[1]: round(v, 2) for k, v in linha.items() if "/" in k}, flush=True)
     if a.salvar:
-        a.salvar.write_text(json.dumps(
-            {"parte": a.parte, "perguntas": len(perguntas), "editais": len(set(grupos)), "metodos": saida},
-            ensure_ascii=False, indent=1))
+        a.salvar.write_text(
+            json.dumps(
+                {"parte": a.parte, "perguntas": len(perguntas), "editais": len(set(grupos)), "metodos": saida},
+                ensure_ascii=False,
+                indent=1,
+            )
+        )
 
 
 if __name__ == "__main__":
